@@ -1,0 +1,674 @@
+[
+    {
+    "_id": "019933ec-601a-7176-98f6-27fc297d44f9",
+    "Name": "Domestic Travel Policy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2720c5",
+    "TmcEntityId": "684170746862190b70915ae2",
+    "OrgId": "*",
+    "OrgEntityId": "67b48c57cfa9a8dc32b38def",
+    "Tracking": {
+        "CreatedBy": "68b80e9b6bd2d3bdc4363214",
+        "CreatedAt": {
+            "$date": "2025-09-10T13:59:13.211Z"
+        },
+        "CreatedByIp": "127.0.0.1",
+        "ModifiedAt": {
+            "$date": "2025-09-11T13:06:22.591Z"
+        },
+        "ModifiedBy": "68b80e9b6bd2d3bdc4363214",
+        "ModifiedByIp": "127.0.0.1"
+    },
+    "IsDisabled": false,
+    "IsActive": true,
+    "Status": "INACTIVE",
+    "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+    "ApplicableForGuests": true,
+    "ApprovalId": null,
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+        "SearchResultPage": true,
+        "ReviewPage": false,
+        "ApprovalPage": false,
+        "PaymentPage": false
+    },
+    "Constraints": [
+        
+        {
+            "PolicyConstraintId": "686e5aba780332d77d7ab095",
+            "Rules": [
+                {
+                    "RuleId": "686e5afd780332d77d7ab096",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "ONWARD"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "687dec8df09869cb79e7d5c9",
+            "Rules": [
+                {
+                    "RuleId": "682ac3b072030e4729260719",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "03:00"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "68305a900643734aad3cb0a0",
+            "Rules": [
+                {
+                    "RuleId": "683051b80643734aad3cb098",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "GREATER_THAN",
+                            "MatchValue": "1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "68305a900643734aad3cb0a0",
+            "Rules": [
+                {
+                    "RuleId": "6890e1b29b494e7a5cb650b8",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN_OR_EQUALS_TO",
+                            "MatchValue": "5"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "6862168fa2abf12a911ac55a",
+            "Rules": [
+                {
+                    "RuleId": "6890e1b29b494e7a5cb650b8",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN_OR_EQUALS_TO",
+                            "MatchValue": "2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "68079fcad20d161ce5dc82c1",
+            "Rules": [
+                {
+                    "RuleId": "68078ac5d20d161ce5dc82bd",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "FIRST_CLASS"
+                        },
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "ECONOMY"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "IsDefault": false,
+    "Products": [
+        "*"
+    ]
+},
+
+{
+    "_id": "01993d34-b82c-7657-93af-b5bf119509b4",
+    "Name": "Travel Management Guidelines",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2720c5",
+    "TmcEntityId": "684170746862190b70915ae2",
+    "OrgId": "*",
+    "OrgEntityId": "67b48c57cfa9a8dc32b38def",
+    "Tracking": {
+        "CreatedBy": "68b80e9b6bd2d3bdc4363214",
+        "CreatedAt": {
+            "$date": "2025-09-12T09:14:49.261Z"
+        },
+        "CreatedByIp": "127.0.0.1",
+        "ModifiedAt": {
+            "$date": "2025-09-12T14:36:18.396Z"
+        },
+        "ModifiedBy": "68bafcc9aaef3ac773c1ee57"
+    },
+    "IsDisabled": false,
+    "IsActive": true,
+    "Status": "INACTIVE",
+    "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+    "ApplicableForGuests": true,
+    "ApprovalId": "67bd3bf96f2d0f3a758c45bf",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+        "SearchResultPage": true,
+        "ReviewPage": true,
+        "ApprovalPage": true,
+        "PaymentPage": false
+    },
+    "Constraints": [
+        {
+            "PolicyConstraintId": "68079fcad20d161ce5dc82c1",
+            "Rules": [
+                {
+                    "RuleId": "68078ac5d20d161ce5dc82bd",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "ECONOMY"
+                        },
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "BUSINESS_CLASS"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "687dec8df09869cb79e7d5c9",
+            "Rules": [
+                {
+                    "RuleId": "682ac3b072030e4729260719",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "03:15"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "686e5aba780332d77d7ab095",
+            "Rules": [
+                {
+                    "RuleId": "686e5afd780332d77d7ab096",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "RETURN"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "686215c4a2abf12a911ac555",
+            "Rules": [
+                {
+                    "RuleId": "6890e0c39b494e7a5cb650b5",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "5"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "6862168fa2abf12a911ac55a",
+            "Rules": [
+                {
+                    "RuleId": "6890e1b29b494e7a5cb650b8",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "EQUALS_TO",
+                            "MatchValue": "3"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "68305a900643734aad3cb0a0",
+            "Rules": [
+                {
+                    "RuleId": "686e149f780332d77d7ab08d",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "6"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "680b57f69b84da0529619272",
+            "Rules": [
+
+                {
+                    "RuleId": "6807456c75f7d22ea4e3fe94",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "Greater_then",
+                            "MatchValue": "01/10/25"
+                        }
+                    ]
+                },
+                {
+                    "RuleId": "6807456c75f7d22ea4e3fe94",
+                    "RuleDisplayOrder": 1,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "less_then",
+                            "MatchValue": "31/10/25"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "686215e8a2abf12a911ac556",
+            "Rules": [
+                {
+                    "RuleId": "6890e1229b494e7a5cb650b6",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "10"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "68621654a2abf12a911ac558",
+            "Rules": [
+                {
+                    "RuleId": "683051b80643734aad3cb098",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "4"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "68305a900643734aad3cb0a9",
+            "Rules": [
+                {
+                    "RuleId": "6890f0629b494e7a5cb650bf",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "6"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "687deb32f09869cb79e7d5c8",
+            "Rules": [
+                {
+                    "RuleId": "6890e1b29b494e7a5cb650b8",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN_OR_EQUALS_TO",
+                            "MatchValue": "3"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "6881ce61fd249eb6152eab56",
+            "Rules": [
+                {
+                    "RuleId": "6807e3d9d20d161ce5dc82d3",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "10000"
+                        }
+                    ]
+                },
+                {
+                    "RuleId": "6807e3d9d20d161ce5dc82d3",
+                    "RuleDisplayOrder": 1,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "EQUALS_TO",
+                            "MatchValue": "12000"
+                        }
+                    ]
+                },
+                {
+                    "RuleId": "6807e3d9d20d161ce5dc82d3",
+                    "RuleDisplayOrder": 2,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN_OR_EQUALS_TO",
+                            "MatchValue": "13000"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "IsDefault": false,
+    "Products": [
+        "*"
+    ]
+},
+{
+    "_id": "019933ec-601a-7176-98f6-27fc297d44f0",
+    "Name": "Domestic Travel Policy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2720c5",
+    "TmcEntityId": "684170746862190b70915ae2",
+    "OrgId": "*",
+    "OrgEntityId": "67b48c57cfa9a8dc32b38def",
+    "Tracking": {
+        "CreatedBy": "68b80e9b6bd2d3bdc4363214",
+        "CreatedAt": {
+            "$date": "2025-09-10T13:59:13.211Z"
+        },
+        "CreatedByIp": "127.0.0.1",
+        "ModifiedAt": {
+            "$date": "2025-09-11T13:06:22.591Z"
+        },
+        "ModifiedBy": "68b80e9b6bd2d3bdc4363214",
+        "ModifiedByIp": "127.0.0.1"
+    },
+    "IsDisabled": false,
+    "IsActive": true,
+    "Status": "INACTIVE",
+    "UserSegmentId": "67bd3bf96f2d0f3a791c9561",
+    "ApplicableForGuests": true,
+    "ApprovalId": null,
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+        "SearchResultPage": true,
+        "ReviewPage": false,
+        "ApprovalPage": false,
+        "PaymentPage": false
+    },
+    "Constraints": [
+        {
+            "PolicyConstraintId": "682b61ad78dd02dc382e177p",
+            "Rules": [
+                {
+                    "RuleId": "680b52a19b84da0529619268",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "MONDAY"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "686e5aba780332d77d7ab095",
+            "Rules": [
+                {
+                    "RuleId": "686e5afd780332d77d7ab096",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "ONWARD"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "687dec8df09869cb79e7d5c9",
+            "Rules": [
+                {
+                    "RuleId": "682ac3b072030e4729260719",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "03:00"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "68305a900643734aad3cb0a9",
+            "Rules": [
+                {
+                    "RuleId": "683051b80643734aad3cb098",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "GREATER_THAN",
+                            "MatchValue": "1"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "687deb32f09869cb79e7d5c8",
+            "Rules": [
+                {
+                    "RuleId": "6890e1b29b494e7a5cb650b8",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN_OR_EQUALS_TO",
+                            "MatchValue": "5"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "6862168fa2abf12a911ac55a",
+            "Rules": [
+                {
+                    "RuleId": "6890e1b29b494e7a5cb650b8",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN_OR_EQUALS_TO",
+                            "MatchValue": "2"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "68079fcad20d161ce5dc82c1",
+            "Rules": [
+                {
+                    "RuleId": "68078ac5d20d161ce5dc82bd",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "FIRST_CLASS"
+                        },
+                        {
+                            "MatchType": "CONTAINS",
+                            "MatchValue": "ECONOMY"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "IsDefault": false,
+    "Products": [
+        "*"
+    ]
+},
+
+{
+    "_id": "0199323a-1556-730c-9198-928a1250de79",
+    "Name": "Travel Policy for IT Department",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2720c5",
+    "TmcEntityId": "684170746862190b70915ae2",
+    "OrgId": "*",
+    "OrgEntityId": "67b48c57cfa9a8dc32b38def",
+    "Tracking": {
+        "CreatedBy": "68b80e9b6bd2d3bdc4363214",
+        "CreatedAt": {
+            "$date": "2025-09-10T06:04:51.415Z"
+        },
+        "CreatedByIp": "127.0.0.1",
+        "ModifiedAt": {
+            "$date": "2025-09-11T09:29:37.633Z"
+        },
+        "ModifiedBy": "68b80e9b6bd2d3bdc4363214",
+        "ModifiedByIp": "127.0.0.1"
+    },
+    "IsDisabled": false,
+    "IsActive": true,
+    "Status": "INACTIVE",
+    "UserSegmentId": "67bd3bf96f2d0f3a791c9563",
+    "ApplicableForGuests": true,
+    "ApprovalId": "019927ef-2f66-72fa-ad6f-04740d2db10a",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+        "SearchResultPage": true,
+        "ReviewPage": true,
+        "ApprovalPage": false,
+        "PaymentPage": false
+    },
+    "Constraints": [
+        {
+            "PolicyConstraintId": "680b57f69b84da0529619272",
+            "Rules": [
+                {
+                    "RuleId": "6807456c75f7d22ea4e3fe94",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "GREATER_THAN_OR_EQUALS_TO",
+                            "MatchValue": "01/11/25"
+                        }
+                    ]
+                },
+                {
+                    "RuleId": "6807456c75f7d22ea4e3fe94",
+                    "RuleDisplayOrder": 1,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN_OR_EQUALS_TO",
+                            "MatchValue": "30/11/25"
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "PolicyConstraintId": "682ad7f3f51a85923f91d48i",
+            "Rules": [
+                {
+                    "RuleId": "682ac3b072030e4729260719",
+                    "RuleDisplayOrder": 0,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "GREATER_THAN",
+                            "MatchValue": "09:00"
+                        }
+                    ]
+                },
+                {
+                    "RuleId": "682ac3b072030e4729260719",
+                    "RuleDisplayOrder": 1,
+                    "RuleOperator": "NOT_APPLICABLE",
+                    "RuleOptions": [
+                        {
+                            "MatchType": "LESS_THAN",
+                            "MatchValue": "17:00"
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "IsDefault": true,
+    "Products": [
+        "*"
+    ]
+}
+
+
+]

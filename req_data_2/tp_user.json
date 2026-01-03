@@ -1,0 +1,34 @@
+{
+    "_id": "678f8dade615c41c8efda808",
+    "UserName": "Sumanth",
+    "Email": "sumanth@mail.com",
+    "PasswordHash": "AQAAAAIAAYagAAAAEESeFIk8rdEYCroGk3z70EppQTYwvl+xNRQsWUOwJ8ogWy5VJ9Y627P9zyO7hoacgw==",
+    "SecurityStamp": "YLJUELPPEFQQUA5CTFKYMJC734JEWWNF",
+    "ConcurrencyStamp": "18274e77-7bf3-484b-bc75-3896ffa1deed",
+    "PhoneNumber": "1234567890",
+    "LockoutEnd": {
+        "$date": "2023-04-17T14:02:10.092Z"
+    },
+    "AccessFailedCount": 0,
+    "DateOfBirth": {
+        "$date": "1990-05-20T00:00:00.000Z"
+    },
+    "IsActive": true,
+    "IsEmailConfirmed": false,
+    "IsLockoutEnabled": true,
+    "IsPhoneNumberConfirmed": false,
+    "IsTwoFactorEnabled": false,
+    "IsdCode": "91",
+    "Tracking": {
+        "CreatedBy": "67615bd9cd58ac147c2710be",
+        "CreatedIp": "192.168.1.10",
+        "CreatedAt": {
+            "$date": "2025-06-02T05:13:00.000Z"
+        },
+        "ModifiedBy": "67615bd9cd58ac147c2710be",
+        "ModifiedIp": "192.168.1.15",
+        "ModifiedAt": {
+            "$date": "2025-06-02T05:13:00.000Z"
+        }
+    }
+}

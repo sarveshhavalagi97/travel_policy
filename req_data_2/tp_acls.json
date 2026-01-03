@@ -1,0 +1,51 @@
+{
+    "_id": "677fa46b596d5d7d41d6a002",
+    "Name": "OrganizationOnboarding - Create Organization",
+    "GroupName": "USER",
+    "Endpoint": "/api/v1/organizationentity",
+    "HttpVerb": "POST",
+    "Description": "Description of the USER",
+    "AccessLevel": "Organization",
+    "LimitType": "MONTHLY",
+    "UsageLimit": 10000,
+    "IsLoginFlag": true,
+    "Attributes": [
+        {
+            "Scope": "MY_ORGANIZATIONONBOARDINGCREATEORGANIZATION_LISTING",
+            "AccessLevel": "ORGANIZATION",
+            "Name": "My Organization Onboarding Create Organization"
+        },
+        {
+            "Scope": "MY_ORG_ENTITY_ORGANIZATIONONBOARDINGCREATEORGANIZATION_LISTING",
+            "AccessLevel": "ORG_ENTITY",
+            "Name": "My Org Entity Organization Onboarding Create Organization"
+        },
+        {
+            "Scope": "MY_ORG_ORGANIZATIONONBOARDINGCREATEORGANIZATION_LISTING",
+            "AccessLevel": "ORGANIZATION",
+            "Name": "My Org Organization Onboarding Create Organization"
+        },
+        {
+            "Scope": "MY_TMC_ENTITY_ORGANIZATIONONBOARDINGCREATEORGANIZATION_LISTING",
+            "AccessLevel": "TMC_ENTITY",
+            "Name": "My Tmc Entity Organization Onboarding Create Organization"
+        },
+        {
+            "Scope": "MY_TMC_ORGANIZATIONONBOARDINGCREATEORGANIZATION_LISTING",
+            "AccessLevel": "TMC",
+            "Name": "My Tmc Organization Onboarding Create Organization"
+        }
+    ],
+    "Tracking": {
+        "CreatedBy": "67615bd9cd58ac147c2710be",
+        "CreatedAt": {
+            "$date": "2025-05-16T05:08:32.236Z"
+        },
+        "CreatedIp": "192.0.1.96",
+        "ModifiedBy": "",
+        "ModifiedAt": {
+            "$date": "2025-05-16T05:08:32.236Z"
+        },
+        "ModifiedIp": "192.0.1.96"
+    }
+}

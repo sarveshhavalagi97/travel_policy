@@ -1,0 +1,1995 @@
+[{
+  "_id": "686e04d8780332d77d7ab088",
+  "RuleName": "Airlines",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "EXACTLY_MATCHES",
+        "DisplayName": "exactly matches",
+        "Hint": "exactly matches e.g. Emirates",
+        "ValidationKey": "EXACTLY_MATCHES_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "DOES_NOT_EXACTLY_MATCH",
+        "DisplayName": "does not exactly match",
+        "Hint": "does not exactly match e.g. Emirates",
+        "ValidationKey": "DOES_NOT_EXACTLY_MATCH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "AUTOCOMPLETE",
+    "Url": "/api/v1/flight/meta/airlines",
+    "SelectionMode": "MULTIPLE",
+    "Placeholder": "Select airlines",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "VALID_OPTION_FROM_API",
+    "RuleValues": [
+      "/api/v1/flight/meta/airlines"
+    ],
+    "Message": "Please select a valid airline from the list.",
+    "Comment": "The entered value must match one of the listed airlines."
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "686229fba2abf12a911ac575",
+  "RuleName": "Airports",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "EXACTLY_MATCHES",
+        "DisplayName": "exactly matches",
+        "Hint": "exactly matches e.g. Dubai International Airport",
+        "ValidationKey": "EXACTLY_MATCHES_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "DOES_NOT_EXACTLY_MATCH",
+        "DisplayName": "does not exactly match",
+        "Hint": "does not exactly match e.g. Dubai International Airport for Punia Airport",
+        "ValidationKey": "DOES_NOT_EXACTLY_MATCH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "CONTAINS",
+        "DisplayName": "contains",
+        "Hint": "contains e.g. Airport for Dubai International Airport",
+        "ValidationKey": "CONTAINS_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "DOES_NOT_CONTAIN",
+        "DisplayName": "does not contain",
+        "Hint": "does not contain e.g. Pun for Dubai International Airport",
+        "ValidationKey": "DOES_NOT_CONTAIN_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "BEGINS_WITH",
+        "DisplayName": "begins with",
+        "Hint": "begins with e.g. Dubai for Dubai International Airport",
+        "ValidationKey": "BEGINS_WITH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "DOES_NOT_BEGIN_WITH",
+        "DisplayName": "does not begin with",
+        "Hint": "does not begin with e.g. Punia for Dubai International Airport",
+        "ValidationKey": "DOES_NOT_BEGIN_WITH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "ENDS_WITH",
+        "DisplayName": "ends with",
+        "Hint": "ends with e.g. Airport for Dubai International Airport",
+        "ValidationKey": "ENDS_WITH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "DOES_NOT_END_WITH",
+        "DisplayName": "does not end with",
+        "Hint": "does not end with e.g. Aircraft for Dubai International Airport",
+        "ValidationKey": "DOES_NOT_END_WITH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "MATCHES_REGEX",
+        "DisplayName": "matches regex",
+        "Hint": "matches regex e.g. ^D.*Airport$ for Dubai International Airport",
+        "ValidationKey": "MATCHES_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "AUTOCOMPLETE",
+    "Url": "/api/v1/meta/grapghql/search",
+    "SelectionMode": "MULTIPLE",
+    "Placeholder": "Search by airport (min. 3 characters)",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "VALID_OPTION_FROM_API",
+    "RuleValues": [
+      "/api/v1/meta/grapghql/search"
+    ],
+    "Message": "Please select a valid airport from the list.",
+    "Comment": "The entered value must match one of the listed airports."
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "683051b80643734aad3cb098",
+  "RuleName": "AllowedNumber",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "Greater Than",
+        "Hint": "Greater than a specified value (e.g., 10)",
+        "ValidationKey": "GREATER_THAN",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "Less Than",
+        "Hint": "Less than a specified value (e.g., 100)",
+        "ValidationKey": "LESS_THAN",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "Equal To",
+        "Hint": "Equal to a specified value (e.g., 50)",
+        "ValidationKey": "EQUALS_TO",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "Greater Than or Equal To",
+        "Hint": "Greater than or equal to a specified value (e.g., 20)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "Less Than or Equal To",
+        "Hint": "Less than or equal to a specified value (e.g., 30)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "TEXT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Enter the number",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^[1-9]\\d{0,4}$"
+    ],
+    "Message": "Enter a valid positive number (e.g., 20).",
+    "Comment": "Accepts only positive integers."
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "686e4c8f780332d77d7ab094",
+  "RuleName": "AmountAboveCheapestValue",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "HIDDEN",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "EXACTLY_MATCHES",
+        "DisplayName": "exactly matches",
+        "Hint": "exactly matches e.g. 2000",
+        "ValidationKey": "EXACTLY_MATCHES_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "CURRENCY",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Enter the currency",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^([1-9]\\d{0,9}|0)$"
+    ],
+    "Message": "Enter a valid amount (e.g., 2000).",
+    "Comment": "Provide a numeric value greater than or equal to 0."
+  },
+  "Validations": [
+    {
+      "InputValidationKey": "EXACTLY_MATCHES_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^([1-9]\\d{0,9}|0)$"
+          ],
+          "Message": "Enter a valid amount (e.g., 2000).",
+          "Comment": "Provide a numeric value greater than or equal to 0."
+        }
+      ]
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "68078ac5d20d161ce5dc82bd",
+  "RuleName": "CabinClass",
+  "MatchType": {
+    "Label": "",
+    "Visibility": "HIDDEN",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "InputValues": [
+      {
+        "Name": "CONTAINS",
+        "DisplayName": "contains",
+        "Hint": "contains e.g. Economy",
+        "ValidationKey": "CONTAINS_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "",
+    "ElementType": "CHECKBOX",
+    "SelectionMode": "MULTIPLE",
+    "InputValues": [
+      {
+        "Name": "ECONOMY",
+        "DisplayName": "Economy",
+        "Hint": "Select Economy class (budget-friendly travel)",
+        "ValidationKey": "ECONOMY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "PREMIUM_ECONOMY",
+        "DisplayName": "Premium Economy",
+        "Hint": "Select Premium Economy class (extra comfort and space)",
+        "ValidationKey": "PREMIUM_ECONOMY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "BUSINESS_CLASS",
+        "DisplayName": "Business Class",
+        "Hint": "Select Business Class (premium seating and services)",
+        "ValidationKey": "BUSINESS_CLASS_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "FIRST_CLASS",
+        "DisplayName": "First Class",
+        "Hint": "Select First Class (luxury travel experience)",
+        "ValidationKey": "FIRST_CLASS_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "Validations": [
+    {
+      "InputValidationKey": "CONTAINS_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "ECONOMY",
+            "PREMIUM_ECONOMY",
+            "BUSINESS_CLASS",
+            "FIRST_CLASS"
+          ],
+          "Message": "All selected",
+          "Comment": "Please select atleast one option from the list."
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "ECONOMY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "ECONOMY"
+          ],
+          "Message": "Economy selected",
+          "Comment": "Please select one option from the list."
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "PREMIUM_ECONOMY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "PREMIUM_ECONOMY"
+          ],
+          "Message": "Premium Economy selected",
+          "Comment": "Please select one option from the list."
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "BUSINESS_CLASS_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "BUSINESS_CLASS"
+          ],
+          "Message": "Business Class selected",
+          "Comment": "Please select one option from the list."
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "FIRST_CLASS_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "FIRST_CLASS"
+          ],
+          "Message": "First Class selected",
+          "Comment": "Please select one option from the list."
+        }
+      ]
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6807ea4dd20d161ce5dc82d5",
+  "RuleName": "CheapestOptions",
+  "MatchType": {
+    "Label": "",
+    "Visibility": "HIDDEN",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "InputValues": [
+      {
+        "Name": "CONTAINS",
+        "DisplayName": "contains",
+        "Hint": "contains e.g. Books Any",
+        "ValidationKey": "CONTAINS_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "",
+    "ElementType": "RADIO",
+    "SelectionMode": "SINGLE",
+    "InputValues": [
+      {
+        "Name": "BOOKS_ANY",
+        "DisplayName": "Books Any",
+        "Hint": "No flexibility preference",
+        "ValidationKey": "BOOKS_ANY_VALIDATE",
+        "ValuePlaceholder": "Select if any option works",
+        "Selected": false
+      },
+      {
+        "Name": "BOOKS_CHEAPEST_ANY",
+        "DisplayName": "Books Cheapest Any",
+        "Hint": "Only the cheapest option allowed",
+        "ValidationKey": "BOOK_CHEAPEST_ONLY_VALIDATE",
+        "ValuePlaceholder": "Select for cheapest only",
+        "Selected": false
+      },
+      {
+        "Name": "BOOKS_FLEXIBLE_ABOVE_THE_CHEAPEST",
+        "DisplayName": "Books Flexible above the Cheapest",
+        "Hint": "Flexible options above the cheapest",
+        "ValidationKey": "BOOKS_FLEXIBLE_ABOVE_THE_CHEAPEST_VALIDATE",
+        "ValuePlaceholder": "Select for flexibility above cheapest",
+        "Selected": false,
+        "SubRules": [
+          "6807f04ad20d161ce5dc82d8"
+        ]
+      },
+      {
+        "Name": "BOOKS_MINIMUM_FLEXIBLE_ABOVE_THE_CHEAPEST",
+        "DisplayName": "Books Minimum Flexible above the Cheapest",
+        "Hint": "Minimum flexibility beyond the cheapest",
+        "ValidationKey": "BOOKS_MINIMUM_FLEXIBLE_ABOVE_THE_CHEAPEST_VALIDATE",
+        "ValuePlaceholder": "Select for minimum flexibility",
+        "Selected": false,
+        "SubRules": [
+          "6807f04ad20d161ce5dc82d8"
+        ]
+      }
+    ]
+  },
+  "Validations": [
+    {
+      "InputValidationKey": "CONTAINS_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "BOOKS_ANY",
+            "BOOKS_CHEAPEST_ANY",
+            "BOOKS_FLEXIBLE_ABOVE_THE_CHEAPEST",
+            "BOOKS_MINIMUM_FLEXIBLE_ABOVE_THE_CHEAPEST"
+          ],
+          "Message": "Please check for all options.",
+          "Comment": "Please check for all options."
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "BOOKS_FLEXIBLE_ABOVE_THE_CHEAPEST",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "6807e08bd20d161ce5dc82cf"
+          ],
+          "Message": "Please provide flexibility details above the cheapest option.",
+          "Comment": "Ensure that flexibility details are provided when selecting an option above the cheapest"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "BOOKS_MINIMUM_FLEXIBLE_ABOVE_THE_CHEAPEST",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "6807f04ad20d161ce5dc82d7"
+          ],
+          "Message": "Please provide minimum flexibility details above the cheapest option.",
+          "Comment": "Ensure that minimum flexibility details are provided when selecting an option above the cheapest"
+        }
+      ]
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6807456c75f7d22ea4e3fe94",
+  "RuleName": "Date",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "EXACTLY_MATCHES",
+        "DisplayName": "exactly matches",
+        "Hint": "exactly matches e.g. 25/12/26",
+        "ValidationKey": "EXACTLY_MATCHES_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "DOES_NOT_EXACTLY_MATCH",
+        "DisplayName": "does not exactly match",
+        "Hint": "does not exactly match e.g. 25/12/26",
+        "ValidationKey": "DOES_NOT_EXACTLY_MATCH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "CONTAINS",
+        "DisplayName": "contains",
+        "Hint": "contains e.g. 25 for 25/12/26",
+        "ValidationKey": "CONTAINS_REGEX",
+        "ValuePlaceholder": "Enter the Value",
+        "Selected": false
+      },
+      {
+        "Name": "DOES_NOT_CONTAIN",
+        "DisplayName": "does not contain",
+        "Hint": "does not contain e.g. 13 for 25/12/26",
+        "ValidationKey": "DOES_NOT_CONTAIN_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "BEGINS_WITH",
+        "DisplayName": "begins with",
+        "Hint": "begins with e.g. 25 for 25/12/26",
+        "ValidationKey": "BEGINS_WITH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "DOES_NOT_BEGIN_WITH",
+        "DisplayName": "does not begin with",
+        "Hint": "does not begin with e.g. 25 for 05/12/26",
+        "ValidationKey": "DOES_NOT_BEGIN_WITH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "ENDS_WITH",
+        "DisplayName": "ends with",
+        "Hint": "ends with e.g. 26 for 25/12/26",
+        "ValidationKey": "ENDS_WITH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "DOES_NOT_END_WITH",
+        "DisplayName": "does not end with",
+        "Hint": "does not end with e.g. 22 for 25/12/26",
+        "ValidationKey": "DOES_NOT_END_WITH_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "MATCHES_REGEX",
+        "DisplayName": "matches regex",
+        "Hint": "matches regex e.g. ^25/.* for 25/08/25",
+        "ValidationKey": "MATCHES_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "DATE",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Enter the date",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "CHAR_LIMIT",
+    "RuleValues": [
+      "200"
+    ],
+    "Message": "Limit exceeded.",
+    "Comment": "A maximum of 200 characters is allowed."
+  },
+  "Validations": [
+    {
+      "InputValidationKey": "EXACTLY_MATCHES_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^(0[1-9]|[12][0-9]|3[01])/(0[1-9]|1[0-2])/\\d{2}$"
+          ],
+          "Message": "Invalid Date Format",
+          "Comment": "Must match date exactly in dd/mm/yy format"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "DOES_NOT_EXACTLY_MATCH_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^(0[1-9]|[12][0-9]|3[01])/(0[1-9]|1[0-2])/\\d{2}$"
+          ],
+          "Message": "Invalid Date Format",
+          "Comment": "Must not match date exactly in dd/mm/yy format"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "CONTAINS_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^(0[1-9]|[1-9][0-9])$"
+          ],
+          "Message": "Invalid Date Fragment",
+          "Comment": "Input must contain a valid two digit number"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "DOES_NOT_CONTAIN_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^(0[1-9]|[1-9][0-9])$"
+          ],
+          "Message": "Invalid Date Fragment",
+          "Comment": "Input must not contain a valid two digit number"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "BEGINS_WITH_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^(0[1-9]|[12][0-9]|3[01])$"
+          ],
+          "Message": "Invalid Date Start",
+          "Comment": "Must start with a valid date"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "DOES_NOT_BEGIN_WITH_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^(0[1-9]|[12][0-9]|3[01])$"
+          ],
+          "Message": "Invalid Date Start",
+          "Comment": "Must not start with a valid date"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "ENDS_WITH_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^[0-9]{2}$"
+          ],
+          "Message": "Invalid Date End",
+          "Comment": "Must end with a valid date"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "DOES_NOT_END_WITH_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^[0-9]{2}$"
+          ],
+          "Message": "Invalid Date End",
+          "Comment": "Must not end with a valid date"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "MATCHES_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            ""
+          ],
+          "Message": "Must be a valid regular expression",
+          "Comment": "Allows any regex expression"
+        }
+      ]
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "680b52a19b84da0529619268",
+  "RuleName": "Days",
+  "MatchType": {
+    "Label": "",
+    "Visibility": "HIDDEN",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "InputValues": [
+      {
+        "Name": "CONTAINS",
+        "DisplayName": "contains",
+        "Hint": "contains e.g. Monday",
+        "ValidationKey": "CONTAINS_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "",
+    "ElementType": "CHECKBOX",
+    "SelectionMode": "MULTIPLE",
+    "InputValues": [
+      {
+        "Name": "ALL",
+        "DisplayName": "All Days",
+        "Hint": "Select All to choose every day of the week",
+        "ValidationKey": "ALL_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "WEEKDAYS",
+        "DisplayName": "Weekdays",
+        "Hint": "Select Weekdays to choose Monday to Friday",
+        "ValidationKey": "WEEKDAYS_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "WEEKENDS",
+        "DisplayName": "Weekends",
+        "Hint": "Select Weekends to choose Saturday and Sunday",
+        "ValidationKey": "WEEKENDS_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "MONDAY",
+        "DisplayName": "Monday",
+        "Hint": "Select Monday for the start of the workweek",
+        "ValidationKey": "MONDAY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "TUESDAY",
+        "DisplayName": "Tuesday",
+        "Hint": "Select Tuesday for the second day of the week",
+        "ValidationKey": "TUESDAY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "WEDNESDAY",
+        "DisplayName": "Wednesday",
+        "Hint": "Select Wednesday for the midweek day",
+        "ValidationKey": "WEDNESDAY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "THURSDAY",
+        "DisplayName": "Thursday",
+        "Hint": "Select Thursday for the day before Friday",
+        "ValidationKey": "THURSDAY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "FRIDAY",
+        "DisplayName": "Friday",
+        "Hint": "Select Friday for the start of the weekend",
+        "ValidationKey": "FRIDAY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "SATURDAY",
+        "DisplayName": "Saturday",
+        "Hint": "Select Saturday for the weekend",
+        "ValidationKey": "SATURDAY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "SUNDAY",
+        "DisplayName": "Sunday",
+        "Hint": "Select Sunday for the end of the week",
+        "ValidationKey": "SUNDAY_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "Validations": [
+    {
+      "InputValidationKey": "CONTAINS_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "ALL",
+            "WEEKDAYS",
+            "WEEKENDS",
+            "MONDAY",
+            "TUESDAY",
+            "WEDNESDAY",
+            "THURSDAY",
+            "FRIDAY",
+            "SATURDAY",
+            "SUNDAY"
+          ],
+          "Message": "All days selected",
+          "Comment": "Must select all options"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "ALL_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "MONDAY",
+            "TUESDAY",
+            "WEDNESDAY",
+            "THURSDAY",
+            "FRIDAY",
+            "SATURDAY",
+            "SUNDAY"
+          ],
+          "Message": "Weekdays selected",
+          "Comment": "Must select Monday to Friday"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "WEEKDAYS_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "MONDAY",
+            "TUESDAY",
+            "WEDNESDAY",
+            "THURSDAY",
+            "FRIDAY"
+          ],
+          "Message": "Weekdays selected",
+          "Comment": "Must select Monday to Friday"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "WEEKENDS_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "SATURDAY",
+            "SUNDAY"
+          ],
+          "Message": "Weekends selected",
+          "Comment": "Must select Saturday and Sunday"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "MONDAY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "MONDAY"
+          ],
+          "Message": "Monday selected",
+          "Comment": "Only Monday is selected"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "TUESDAY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "TUESDAY"
+          ],
+          "Message": "Tuesday selected",
+          "Comment": "Only Tuesday is selected"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "WEDNESDAY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "WEDNESDAY"
+          ],
+          "Message": "Wednesday selected",
+          "Comment": "Only Wednesday is selected"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "THURSDAY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "THURSDAY"
+          ],
+          "Message": "Thursday selected",
+          "Comment": "Only Thursday is selected"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "FRIDAY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "FRIDAY"
+          ],
+          "Message": "Friday selected",
+          "Comment": "Only Friday is selected"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "SATURDAY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "SATURDAY"
+          ],
+          "Message": "Saturday selected",
+          "Comment": "Only Saturday is selected"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "SUNDAY_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "SUNDAY"
+          ],
+          "Message": "Sunday selected",
+          "Comment": "Only Sunday is selected"
+        }
+      ]
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6807e3d9d20d161ce5dc82d3",
+  "RuleName": "Fare",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "greater than",
+        "Hint": "Greater than a specified value (e.g., 10)",
+        "ValidationKey": "GREATER_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "less than",
+        "Hint": "Less than a specified value (e.g., 100)",
+        "ValidationKey": "LESS_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "equals to",
+        "Hint": "Equal to a specified value (e.g., 50)",
+        "ValidationKey": "EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "greater than or equals to",
+        "Hint": "Greater than or equal to a specified value (e.g., 20)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "less than or equals to",
+        "Hint": "Less than or equal to a specified value (e.g., 30)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "CURRENCY",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Enter the fare",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^([1-9]\\d{0,9}|0)$"
+    ],
+    "Message": "Enter a valid fare amount (e.g., 2000).",
+    "Comment": "Must be a number (e.g., 2000)."
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6807f04ad20d161ce5dc82d8",
+  "RuleName": "FlexibilityOptions",
+  "MatchType": {
+    "Label": "",
+    "Visibility": "HIDDEN",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "InputValues": [
+      {
+        "Name": "CONTAINS",
+        "DisplayName": "contains",
+        "Hint": "contains e.g. Percentage above the Cheapest",
+        "ValidationKey": "CONTAINS_REGEX",
+        "ValuePlaceholder": "Enter the Value",
+        "Selected": true
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "",
+    "ElementType": "CHECKBOX",
+    "SelectionMode": "MULTIPLE",
+    "InputValues": [
+      {
+        "Name": "PERCENTAGE_ABOVE_THE_CHEAPEST",
+        "DisplayName": "Percentage above the Cheapest",
+        "Hint": "e.g. 10",
+        "ValidationKey": "PERCENTAGE_ABOVE_THE_CHEAPEST",
+        "ValuePlaceholder": "Enter percentage above cheapest",
+        "Selected": false,
+        "SubRules": [
+          "686e496a780332d77d7ab093"
+        ]
+      },
+      {
+        "Name": "AMOUNT_ABOVE_THE_CHEAPEST",
+        "DisplayName": "Amount above the Cheapest",
+        "Hint": "e.g. 2000",
+        "ValidationKey": "AMOUNT_ABOVE_THE_CHEAPEST",
+        "ValuePlaceholder": "Enter amount above cheapest",
+        "Selected": false,
+        "SubRules": [
+          "686e4c8f780332d77d7ab094"
+        ]
+      }
+    ]
+  },
+  "Validations": [
+    {
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "PERCENTAGE_ABOVE_THE_CHEAPEST",
+            "AMOUNT_ABOVE_THE_CHEAPEST"
+          ],
+          "Message": "Select any options",
+          "Comment": "Select any options"
+        }
+      ],
+      "InputValidationKey": "CONTAINS_REGEX"
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "686e496a780332d77d7ab093",
+  "RuleName": "PercentageAboveCheapestValue",
+  "MatchType": {
+    "Label": "",
+    "Visibility": "HIDDEN",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "EXACTLY_MATCHES",
+        "DisplayName": "exactly matches",
+        "Hint": "exactly matches e.g. 20",
+        "ValidationKey": "EXACTLY_MATCHES_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "",
+    "ElementType": "PERCENTAGE",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Enter the percent",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^(100|[1-9][0-9]?)$"
+    ],
+    "Message": "Enter a valid percentage (e.g., 10).",
+    "Comment": "Value should be between 1 and 100 inclusive."
+  },
+  "Validations": [
+    {
+      "InputValidationKey": "EXACTLY_MATCHES_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "REGEX",
+          "RuleValues": [
+            "^(100|[1-9][0-9]?)$"
+          ],
+          "Message": "Enter a valid percentage (e.g., 10).",
+          "Comment": "Value should be between 1 and 100 inclusive."
+        }
+      ]
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682ac3b072030e4729260719",
+  "RuleName": "Time",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "Greater Than",
+        "Hint": "Greater than a specified value (e.g., 10:10)",
+        "ValidationKey": "GREATER_THAN",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "Less Than",
+        "Hint": "Less than a specified value (e.g., 10:10)",
+        "ValidationKey": "LESS_THAN",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "Equal To",
+        "Hint": "Equal to a specified value (e.g., 10:11)",
+        "ValidationKey": "EQUALS_TO",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "Greater Than or Equal To",
+        "Hint": "Greater than or equal to a specified value (e.g., 10:15)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "Less Than or Equal To",
+        "Hint": "Less than or equal to a specified value (e.g., 12:10)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "TIME",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Enter the time",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^([01]\\d|2[0-3]):([0-5]\\d)$"
+    ],
+    "Message": "Enter a valid time in HH:MM format (e.g., 09:30).",
+    "Comment": "Time must be in 24-hour format (e.g., 09:30 or 23:59)."
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "686e5afd780332d77d7ab096",
+  "RuleName": "TripTypes",
+  "MatchType": {
+    "Label": "",
+    "Visibility": "HIDDEN",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "InputValues": [
+      {
+        "Name": "CONTAINS",
+        "DisplayName": "contains",
+        "Hint": "contains e.g. Onward",
+        "ValidationKey": "CONTAINS_REGEX",
+        "ValuePlaceholder": "",
+        "Selected": true
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "",
+    "ElementType": "CHECKBOX",
+    "SelectionMode": "MULTIPLE",
+    "InputValues": [
+      {
+        "Name": "ONWARD",
+        "DisplayName": "Onward",
+        "Hint": "Select for one-way or outbound trips",
+        "ValidationKey": "ONWARD_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "RETURN",
+        "DisplayName": "Return",
+        "Hint": "Select for return or inbound trips",
+        "ValidationKey": "RETURN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "Validations": [
+    {
+      "InputValidationKey": "CONTAINS_REGEX",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "ONWARD",
+            "RETURN"
+          ],
+          "Message": "Selected value must be exactly either ONWARD or RETURN",
+          "Comment": "Selected value must be exactly either ONWARD or RETURN"
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "ONWARD_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "ONWARD"
+          ],
+          "Message": "Selected value must be exactly ONWARD",
+          "Comment": "The value should match the predefined option ONWARD exactly."
+        }
+      ]
+    },
+    {
+      "InputValidationKey": "RETURN_VALIDATE",
+      "Conditions": [
+        {
+          "RuleType": "CONTAINS",
+          "RuleValues": [
+            "RETURN"
+          ],
+          "Message": "Selected value must be exactly RETURN",
+          "Comment": "The value should match the predefined option RETURN exactly."
+        }
+      ]
+    }
+  ],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "686e149f780332d77d7ab08d",
+  "RuleName": "Minimum Baggage",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "greater than",
+        "Hint": "Greater than a specified value (e.g., 10)",
+        "ValidationKey": "GREATER_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "less than",
+        "Hint": "Less than a specified value (e.g., 100)",
+        "ValidationKey": "LESS_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "equals to",
+        "Hint": "Equal to a specified value (e.g., 50)",
+        "ValidationKey": "EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "greater than or equals to",
+        "Hint": "Greater than or equal to a specified value (e.g., 20)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "less than or equals to",
+        "Hint": "Less than or equal to a specified value (e.g., 30)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "Kilograms",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Enter baggage",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^(0|[1-9]\\d{0,9})$"
+    ],
+    "Message": "Enter a valid baggage weight (e.g., 20).",
+    "Comment": "Value must be a valid number in kilograms."
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6890e0c39b494e7a5cb650b5",
+  "RuleName": "NumberOfBookingsPerMonth",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "Greater Than",
+        "Hint": "Greater than a specified value (e.g., 10)",
+        "ValidationKey": "GREATER_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "Less Than",
+        "Hint": "Less than a specified value (e.g., 100)",
+        "ValidationKey": "LESS_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "Equal To",
+        "Hint": "Equal to a specified value (e.g., 50)",
+        "ValidationKey": "EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "Greater Than or Equal To",
+        "Hint": "Greater than or equal to a specified value (e.g., 20)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "Less Than or Equal To",
+        "Hint": "Less than or equal to a specified value (e.g., 30)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "TEXT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Number of bookings",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^[1-9]\\d{0,5}$"
+    ],
+    "Message": "Enter a valid number of bookings (e.g., 20).",
+    "Comment": "Enter the total bookings as a numeric value."
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6890e1229b494e7a5cb650b6",
+  "RuleName": "NumberOfBookingsPerYear",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "Greater Than",
+        "Hint": "Greater than a specified value (e.g., 10)",
+        "ValidationKey": "GREATER_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "Less Than",
+        "Hint": "Less than a specified value (e.g., 100)",
+        "ValidationKey": "LESS_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "Equal To",
+        "Hint": "Equal to a specified value (e.g., 50)",
+        "ValidationKey": "EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "Greater Than or Equal To",
+        "Hint": "Greater than or equal to a specified value (e.g., 20)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "Less Than or Equal To",
+        "Hint": "Less than or equal to a specified value (e.g., 30)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "TEXT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Number of bookings",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^[1-9]\\d{0,5}$"
+    ],
+    "Message": "Enter a valid number of bookings (e.g., 20).",
+    "Comment": "Enter the total bookings as a numeric value."
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6890e1b29b494e7a5cb650b7",
+  "RuleName": "NumberOfBookings",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "Greater Than",
+        "Hint": "Greater than a specified value (e.g., 10)",
+        "ValidationKey": "GREATER_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "Less Than",
+        "Hint": "Less than a specified value (e.g., 100)",
+        "ValidationKey": "LESS_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "Equal To",
+        "Hint": "Equal to a specified value (e.g., 50)",
+        "ValidationKey": "EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "Greater Than or Equal To",
+        "Hint": "Greater than or equal to a specified value (e.g., 20)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "Less Than or Equal To",
+        "Hint": "Less than or equal to a specified value (e.g., 30)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "TEXT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Number of bookings",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^[1-9]\\d{0,5}$"
+    ],
+    "Message": "Enter a valid number of bookings (e.g., 20).",
+    "Comment": "Enter the total bookings as a numeric value."
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6890e1b29b494e7a5cb650b8",
+  "RuleName": "Duration",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "Greater Than",
+        "Hint": "Greater than a specified value (e.g., 10)",
+        "ValidationKey": "GREATER_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "Less Than",
+        "Hint": "Less than a specified value (e.g., 10)",
+        "ValidationKey": "LESS_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "Equal To",
+        "Hint": "Equal to a specified value (e.g., 50)",
+        "ValidationKey": "EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "Greater Than or Equal To",
+        "Hint": "Greater than or equal to a specified value (e.g., 20)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "Less Than or Equal To",
+        "Hint": "Less than or equal to a specified value (e.g., 30)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "TEXT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Number of days",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^[1-9]\\d{0,9}$"
+    ],
+    "Message": "Enter a valid number of days (e.g., 20).",
+    "Comment": "Enter the total number of days as a numeric value."
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6890f0629b494e7a5cb650bf",
+  "RuleName": "AllowedTravellers",
+  "MatchType": {
+    "Label": "Match Type",
+    "Visibility": "VISIBLE",
+    "ElementType": "SELECT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Select",
+    "InputValues": [
+      {
+        "Name": "GREATER_THAN",
+        "DisplayName": "Greater Than",
+        "Hint": "Greater than a specified value (e.g., 10)",
+        "ValidationKey": "GREATER_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": true
+      },
+      {
+        "Name": "LESS_THAN",
+        "DisplayName": "Less Than",
+        "Hint": "Less than a specified value (e.g., 100)",
+        "ValidationKey": "LESS_THAN_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "EQUALS_TO",
+        "DisplayName": "Equal To",
+        "Hint": "Equal to a specified value (e.g., 50)",
+        "ValidationKey": "EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "GREATER_THAN_OR_EQUALS_TO",
+        "DisplayName": "Greater Than or Equal To",
+        "Hint": "Greater than or equal to a specified value (e.g., 20)",
+        "ValidationKey": "GREATER_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      },
+      {
+        "Name": "LESS_THAN_OR_EQUALS_TO",
+        "DisplayName": "Less Than or Equal To",
+        "Hint": "Less than or equal to a specified value (e.g., 30)",
+        "ValidationKey": "LESS_THAN_OR_EQUALS_TO_VALIDATE",
+        "ValuePlaceholder": "",
+        "Selected": false
+      }
+    ]
+  },
+  "ValueType": {
+    "Label": "Value",
+    "ElementType": "TEXT",
+    "SelectionMode": "SINGLE",
+    "Placeholder": "Number of travellers",
+    "InputValues": []
+  },
+  "CommonValidation": {
+    "RuleType": "REGEX",
+    "RuleValues": [
+      "^[1-9]$"
+    ],
+    "Message": "Enter a valid number of travellers (1–9).",
+    "Comment": "Provide a valid number of travellers (e.g., 4)"
+  },
+  "Validations": [],
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+}]

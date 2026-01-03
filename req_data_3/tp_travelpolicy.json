@@ -1,0 +1,3165 @@
+[
+  {
+    "_id": "67615bd9cd58ac147c2710be",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "TmcEntityId": "67626cbdb63c66c4ab3466df",
+    "OrgId": "67b48c57cfa9a8dc32a2fae7",
+    "OrgEntityId": "67b48c57cfa9a8dc32b38def",
+    "UserSegmentId": "68388a16d3a785c8681ccfbd",
+    "Name": "Holidays Policy",
+    "IsInPolicy": true,
+    "IsDefault": true,
+    "BookOutOfPolicyOption": "DENY",
+    "IsDisabled": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": true
+    },
+    "Products": [
+      "*"
+    ],
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleName": "START_DATE",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "GREATER_THAN",
+                "MatchValue": "2025-06-25"
+              }
+            ]
+          },
+          {
+            "RuleName": "END_DATE",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "MATCHES_REGEX",
+                "MatchValue": "^2025-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "PolicyConstraintId": "5",
+        "Rules": [
+          {
+            "RuleName": "CABIN_CLASS",
+            "RuleOperator": "ANY",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES",
+                "MatchValue": "ECONOMY"
+              },
+              {
+                "MatchType": "EXACTLY_MATCHES",
+                "MatchValue": "PREMIUM_ECONOMY"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "PolicyConstraintId": "9",
+        "Rules": [
+          {
+            "RuleName": "MINIMUM_FARE",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "GREATER_THAN",
+                "MatchValue": "2000"
+              }
+            ]
+          },
+          {
+            "RuleName": "MAXIMUM_FARE",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "LESS_THAN",
+                "MatchValue": "5000"
+              }
+            ]
+          },
+          {
+            "RuleName": "BOOKS_ANY",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES",
+                "MatchValue": "BOOKS_ANY"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "PolicyConstraintId": "9",
+        "Rules": [
+          {
+            "RuleName": "MINIMUM_FARE",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "GREATER_THAN",
+                "MatchValue": "2000"
+              }
+            ]
+          },
+          {
+            "RuleName": "MAXIMUM_FARE",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "LESS_THAN",
+                "MatchValue": "5000"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "PolicyConstraintId": "14",
+        "Rules": [
+          {
+            "RuleName": "CITY",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES",
+                "MatchValue": "Delhi"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "PolicyConstraintId": "23",
+        "Rules": [
+          {
+            "RuleName": "COUNTRY",
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES",
+                "MatchValue": "India"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Tracking": {
+      "CreatedBy": "67615bd9cd58ac147c2710be",
+      "CreatedAt": "2025-01-27T10:54:12.783000",
+      "CreatedIp": "192.0.1.96",
+      "ModifiedBy": "67c56bacf5f1e77f59728094",
+      "ModifiedAt": "2025-07-28T16:25:03.954000",
+      "ModifiedIp": "192.0.1.96",
+      "ModifiedByIp": "192.168.1.1"
+    },
+    "IsActive": true,
+    "ApprovalId": "67bd3bf96f2d0f3a758cx9562",
+    "HideOutOfPolicyOption": false,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196c3a4-00ca-743b-a2a8-4502deeaf951",
+    "Name": "GLBAL Travel policy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-12T08:37:07.402000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-07-17T13:36:27.832000",
+      "ModifiedBy": "67c56bacf5f1e77f59728094"
+    },
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": true,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "IsDisabled": true,
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196cda1-9bb4-77bd-9e0a-8623d1760f25",
+    "Name": "Travel Policy for Jkr",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-14T07:10:42.612000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-08-23T08:54:08.002000",
+      "ModifiedBy": "67c56bacf5f1e77f59728094"
+    },
+    "IsActive": false,
+    "UserSegmentId": "68388a16d3a785c8681ccfbd",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "1687"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "08/05/25yuu"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE",
+    "ApplicableForGuests": true
+  },
+  {
+    "_id": "0196cda5-2332-7252-bff8-198dfefef426",
+    "Name": "TP for IT Team",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-14T07:14:33.906000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-08-26T12:15:20.880000",
+      "ModifiedBy": "67c56bacf5f1e77f59728094"
+    },
+    "IsActive": false,
+    "UserSegmentId": "68388a16d3a785c8681ccfbd",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "16/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "16/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE",
+    "ApplicableForGuests": true
+  },
+  {
+    "_id": "0196cdf9-dd71-76be-a3c7-b0a748e1363c",
+    "Name": "Internation Travel policy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-14T08:47:06.609000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-14T13:01:11.810000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": true,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/06/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "22/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196cefd-ff4d-7154-bc78-621d434d639a",
+    "Name": "Diwali vacation policy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2fae7",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-14T13:31:14.638000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "172.27.227.230",
+      "ModifiedAt": "2025-07-11T08:54:41",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": true,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": true,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d25a-f517-7036-9afa-c87741c0041f",
+    "Name": "Traveller new",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T05:11:38.519000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-07-15T13:56:51.378000",
+      "ModifiedBy": "67c56bacf5f1e77f59728094"
+    },
+    "IsActive": false,
+    "UserSegmentId": "67bd3bf96f2d0f3a791c9513",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "",
+    "Status": "ARCHIVED"
+  },
+  {
+    "_id": "0196d274-fd15-730d-9c7a-3ebbc662cca9",
+    "Name": "New travel policy for interns",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T05:40:04.501000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-15T09:07:41.033000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": false,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "16/10/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d2d1-6a96-7663-8595-a9dc9ba3b44b",
+    "Name": "Travel Policy for SDEs",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T07:21:01.847000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-15T07:22:14.862000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "09tf"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_CONTAIN_REGEX",
+                "MatchValue": "09"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196a41a-772c-740e-9a45-543ed21cc8ee",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d31c-eb8a-7595-93c8-dc4f29f1a745",
+    "Name": "Travel Policy for Male Employees",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T08:43:30.058000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-07-16T07:29:47.600000",
+      "ModifiedBy": "67c56bacf5f1e77f59728094"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": true,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "16/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "17/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196c9d4-cd77-7251-b336-a1d345e502ed",
+    "Status": "active"
+  },
+  {
+    "_id": "0196d334-247a-7037-8588-ae5b45648aab",
+    "Name": "Travel Policy for jaya",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:08:51.962000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T09:09:03.108000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "14"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "15"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d340-0f42-7269-ab67-c5f5eeb487e0",
+    "Name": "Travel Policy for jaya",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:21:52.962000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T09:22:00.363000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d345-3783-7503-abe7-267e7f910d9b",
+    "Name": "Travel Policy for jaya",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:27:30.947000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-15T09:27:50.675000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "16"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "16/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d347-286f-71e9-8658-3ae06d5811cb",
+    "Name": "Travel Policy for jaya",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:29:38.159000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T09:29:45.534000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d34a-d5da-71a6-8010-90b8a6c4f173",
+    "Name": "Travel Policy for jaya",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:33:39.162000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T09:47:28.876000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "16/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d34f-ca35-752c-9b36-67a0b4a69a48",
+    "Name": "Travel Policy for jaya123",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:39:03.861000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-07-11T06:41:03.804000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d358-9a0e-7679-9506-620f2dabf156",
+    "Name": "DT TP",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:48:41.358000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T09:48:47.464000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "15"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d35a-2ec2-74d1-84e1-c4f26fff18ce",
+    "Name": "Travel Policy for jaya",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:50:24.962000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T09:50:38.165000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "15"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d35b-02e2-76b1-ae94-0b32e09c8fb4",
+    "Name": "Travel Policy for jaya",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:51:19.266000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T09:51:26.627000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "15"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d35b-80a6-7581-bd2b-e3ca0f42646f",
+    "Name": "Travel Policy for jaya",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T09:51:51.463000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T09:51:56.157000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "15"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d424-3767-70ad-a762-fa104f2d4008",
+    "Name": "Travel Policy for Male Employees",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T13:31:05.447000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T13:35:43.958000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "09"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_CONTAIN_REGEX",
+                "MatchValue": "98"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d428-33c7-768c-8b33-eaf1175f7799",
+    "Name": "Travel Policy for SDEs",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-15T13:35:26.663000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-15T13:36:18.166000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "09"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_CONTAIN_REGEX",
+                "MatchValue": "16"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d787-b0e3-7734-8271-b4bc4ed71d0b",
+    "Name": "Travel Policy for DTTP",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-16T05:18:36.259000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-16T05:19:53.161000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": true,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "DOES_NOT_EXACTLY_MATCH_REGEX",
+                "MatchValue": "16"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "15/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d87f-6c6a-7356-b32b-09e42aaa31e2",
+    "Name": "Travel Policy1",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-16T09:49:11.658000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-19T09:23:53.558000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": true,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "21/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "23/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196a41c-09a7-75a7-b4b6-431db2193954",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d89c-59eb-72f9-a725-b990f7bce915",
+    "Name": "New Travel policy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-16T10:20:47.467000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-05-16T10:24:47.735000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": true,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "21/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "23/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196d8bd-a813-7377-a90d-605855ca6701",
+    "Name": "New travel policy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-16T10:57:10.163000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-19T09:06:11.361000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": true,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "17/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "ENDS_WITH_REGEX",
+                "MatchValue": "17/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196a41c-555c-77b8-bf4d-0c69114d1bbf",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196e773-5eba-7640-9b12-eb62490cc3ba",
+    "Name": "Winter Holiday TP3",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-19T07:30:19.962000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-21T10:36:37.884000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196e7b7-21a7-72dd-a259-3e722b7b7277",
+    "Name": "Winter Holiday Travelpolicy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-19T08:44:20.775000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-05-30T13:19:39.785000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": false,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196e7d6-aed7-7224-822d-b2a6fb559347",
+    "Name": "summer TP",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-19T09:18:48.535000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-06-03T13:42:31.672000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "ENDS_WITH_REGEX",
+                "MatchValue": "13/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "20/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196e824-26fb-77b7-8300-3d0a4d794c66",
+    "Name": "Winter Holiday Default",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-19T10:43:25.634000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-05-19T13:15:25.139000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": false,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196e82f-2a14-75a5-afb9-947bdb879e8b",
+    "Name": "Winter Holiday Default131",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-19T10:55:27.252000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-07-11T07:29:28.503000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196f78c-9ab5-7772-967a-e4e1721f94f7",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196e859-e3a0-755e-a963-ecec567c9962",
+    "Name": "TP1",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-19T11:42:07.264000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-05-21T10:36:30.278000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "MATCHES_REGEX",
+                "MatchValue": "^25/.*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "21/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196e860-c7b1-72fb-8a45-7a202c02816f",
+    "Name": "Winter Holiday Default111",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-19T11:49:38.865000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-05-19T13:14:57.972000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196a41a-772c-740e-9a45-543ed21cc8ee",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196e87f-a221-77fe-a18e-7225295017cb",
+    "Name": "Winter Holiday Default1111",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-19T12:23:20.865000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-05-21T10:36:23.992000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196a41c-b2b1-717c-9a60-a5a91b7e2a80",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196ec3d-9d17-7373-82d9-0df04514392c",
+    "Name": "Employee Travel Guidelines",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-20T05:49:43.063000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-05-20T12:11:55.713000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680f5e9708d885e700b46503",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "20/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "23/05/25"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "22/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "ENDS_WITH_REGEX",
+                "MatchValue": "29/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196ec25-b45b-7514-a660-d2b2d9d69bf5",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196ec6d-c11f-7768-bc2f-b7f0555c1123",
+    "Name": "value edited",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-20T06:42:18.015000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-06-03T13:42:32.220000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196f150-ec4f-7493-8050-091e7bea809b",
+    "Name": "Summer TP",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-21T05:28:54.607000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-05-21T10:36:03.489000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "03/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "09"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196a3f8-c559-7411-aeaa-572d8f6fcd17",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196f1b4-c2e8-7307-8774-d939e44311a5",
+    "Name": "Travel Policy for Male Employees",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-21T07:17:57.608000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-05-21T07:18:59.506000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": true,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "09/05/26"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196f206-0281-7044-a02a-0bb168c26d35",
+    "Name": "Travel Management Guidelines",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-21T08:46:42.305000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-05-21T10:36:09.169000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "22/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "19/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196f27c-ea4f-74be-8d00-4400c82c6803",
+    "Name": "Summe",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-21T10:56:34.895000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-06-03T13:42:49.816000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196f6d3-1339-76e0-9125-b23cd5ee42af",
+    "Name": "TP14",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-22T07:09:10.329000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-06-03T13:42:54.425000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "23/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "30/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196f773-4458-7029-a8f1-c2c424bc3cd5",
+    "Name": "DEFAULTT TP",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-22T10:04:08.664000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-06-03T13:42:58.513000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196ec25-b45b-7514-a660-d2b2d9d69bf5",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196f7d2-b145-77d3-939a-668e1ccda517",
+    "Name": "Travel policyy",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-22T11:48:22.469000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-06-03T13:42:26.628000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "ALLOW",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": true,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "BEGINS_WITH_REGEX",
+                "MatchValue": "22/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "ENDS_WITH_REGEX",
+                "MatchValue": "31/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196f14e-9b14-709f-933c-44e0b7f30367",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196f808-e22b-742d-86e3-e662387d5e84",
+    "Name": "DEFALUT TP1",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-22T12:47:33.931000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-09-03T11:06:45.779000",
+      "ModifiedBy": "67c56bacf5f1e77f59728094"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "6811e5b954f07db83f08e14e",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "22/05/25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": "29/05/25"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "INACTIVE"
+  },
+  {
+    "_id": "0196f814-989f-708b-84cb-66994d32cd16",
+    "Name": "Diwali vacation policy  1",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2fae7",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-22T13:00:21.535000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "172.27.227.230",
+      "ModifiedAt": "2025-07-11T07:15:42.303000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsActive": true,
+    "UserSegmentId": "68388a16d3a785c8681ccfbd",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": true,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ARCHIVED"
+  },
+  {
+    "_id": "0196f855-1154-73ff-bce9-c6d3588e2e61",
+    "Name": "Diwali vacation policy  1",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2fae7",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-22T14:10:46.740000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-07-10T11:03:23.310000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": true,
+    "UserSegmentId": "68388a16d3a785c8681ccfbd",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": true,
+      "ApprovalPage": true,
+      "PaymentPage": true
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196a3f8-c559-7411-aeaa-572d8f6fcd17",
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196fba9-2a6a-7012-9d05-d390cf132822",
+    "Name": "DEFALUT12",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-23T05:41:29.834000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "127.0.0.1",
+      "ModifiedAt": "2025-09-05T06:02:10.552000",
+      "ModifiedBy": "67c56bacf5f1e77f59728094"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "25"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "EXACTLY_MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "INACTIVE"
+  },
+  {
+    "_id": "0196fbae-a883-7662-b100-92ac5b65da52",
+    "Name": "DEFALUT1",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-23T05:47:29.795000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-09-04T10:42:34.358000",
+      "ModifiedBy": "67c56bacf5f1e77f59728094"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": false,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "34"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "MATCHES_REGEX",
+                "MatchValue": "90"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "INACTIVE"
+  },
+  {
+    "_id": "0196fbb1-c692-711f-89ba-53eef77e20c7",
+    "Name": "DEFALUT123",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-23T05:50:54.098000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": null,
+      "ModifiedAt": "2025-06-03T13:43:36.512000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": false,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "35"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": null,
+    "Status": "ACTIVE"
+  },
+  {
+    "_id": "0196fbb2-ebfa-753b-875d-459e5d4c1239",
+    "Name": "Default1313",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "OrgId": "67b48c57cfa9a8dc22a2faf6",
+    "Tracking": {
+      "CreatedBy": "67c56bacf5f1e77f59718083",
+      "CreatedAt": "2025-05-23T05:52:09.210000",
+      "CreatedByIp": "127.0.0.1",
+      "ModifiedByIp": "192.168.1.1",
+      "ModifiedAt": "2025-06-03T13:42:19.926000",
+      "ModifiedBy": "67c56bacf5f1e77f59718083"
+    },
+    "IsDisabled": true,
+    "IsActive": false,
+    "UserSegmentId": "*",
+    "BookOutOfPolicyOption": "DENY",
+    "HideOutOfPolicyOption": false,
+    "IsInPolicy": true,
+    "PolicyRevalidation": {
+      "SearchResultPage": true,
+      "ReviewPage": false,
+      "ApprovalPage": false,
+      "PaymentPage": false
+    },
+    "Constraints": [
+      {
+        "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+        "Rules": [
+          {
+            "RuleDisplayOrder": 0,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "CONTAINS_REGEX",
+                "MatchValue": "4"
+              }
+            ]
+          },
+          {
+            "RuleDisplayOrder": 1,
+            "RuleOperator": "NOT_APPLICABLE",
+            "RuleOptions": [
+              {
+                "MatchType": "MATCHES_REGEX",
+                "MatchValue": ".*"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "OrgEntityId": "*",
+    "IsDefault": false,
+    "Products": [
+      "*"
+    ],
+    "ApprovalId": "0196fbdc-88f3-7486-ae4f-c99e80854060",
+    "Status": "ACTIVE"
+  }
+]

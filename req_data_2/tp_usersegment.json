@@ -1,0 +1,46 @@
+{
+    "_id": "67bd3bf96f2d0f3a798c9562",
+    "Name": "Team Excellence",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67b5dc5b4bbf8cbea47848d3",
+    "TmcEntityId": "67e54df5910683b1d54e5ade",
+    "OrgId": "67626ef1b63c66c4ab2710c6",
+    "OrgEntityId": "67626ef1b63c66c4ab2710c6",
+    "Profiles": [
+        "6788d39ed4151ac0ef8646eb",
+        "6788d53dd4151ac0ef8646ef",
+        "678f8d5de615c41c8efda806",
+        "678f8dade615c41c8efda809"
+    ],
+    "Tags": [
+        {
+            "TagId": "680cd5e4761f3abd5e8901fc",
+            "ExcludedValues": [
+                "1"
+            ]
+        },
+        {
+            "TagId": "680cd50c761f3abd5e8901fb",
+            "IncludedValues": [
+                "1",
+                "2"
+            ]
+        },
+        {
+            "TagId": "680cef4f761f3abd5e890219"
+        }
+    ],
+    "Tracking": {
+        "CreatedBy": "67615bd9cd58ac147c2710be",
+        "CreatedAt": {
+            "$date": "2025-01-27T10:54:12.783Z"
+        },
+        "CreatedIp": "192.0.1.96",
+        "ModifiedBy": "67615bd9cd58ac147c2710be",
+        "ModifiedAt": {
+            "$date": "2025-01-27T10:54:12.783Z"
+        },
+        "ModifiedIp": "192.0.1.96"
+    },
+    "IsActive": true
+}

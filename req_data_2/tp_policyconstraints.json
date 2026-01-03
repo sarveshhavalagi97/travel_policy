@@ -1,0 +1,1254 @@
+[{
+  "_id": "682b6f6b78dd02dc382e1785",
+  "Name": "Airlines",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "686e04d8780332d77d7ab088",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "680f5e8108d885e700b46502",
+  "Name": "Arrival Date (DDMMYY)",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "Start Date",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "End Date",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682b619778dd02dc382e177a",
+  "Name": "Arrival Days (List of days of the week)",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "680b52a19b84da0529619268",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682b622c78dd02dc382e177e",
+  "Name": "Arrival Time (HH:MM)",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "682ac3b072030e4729260719",
+        "RuleDisplayName": "Start Time",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "682ac3b072030e4729260719",
+        "RuleDisplayName": "End Time",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "680743ca75f7d22ea4e3fe90",
+  "Name": "Booking Date (DDMMYY)",
+  "Bucket": "Booking",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "Start Date",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "End Date",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "680b56fb9b84da052961926e",
+  "Name": "Booking Days (List of days of the week)",
+  "Bucket": "Booking",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "680b52a19b84da0529619268",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682b620d78dd02dc382e177d",
+  "Name": "Booking Time (HH:MM)",
+  "Bucket": "Booking",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "682ac3b072030e4729260719",
+        "RuleDisplayName": "Start Time",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "682ac3b072030e4729260719",
+        "RuleDisplayName": "End Time",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "680b57f69b84da0529619272",
+  "Name": "Departure Date (DDMMYY)",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "Start Date",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "End Date",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682b61ad78dd02dc382e177b",
+  "Name": "Departure Days (List of days of the week)",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "680b52a19b84da0529619268",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682ad7f3f51a85923f91d48e",
+  "Name": "Departure Time (HH:MM)",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "682ac3b072030e4729260719",
+        "RuleDisplayName": "Start Time",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "682ac3b072030e4729260719",
+        "RuleDisplayName": "End Time",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "68079fcad20d161ce5dc82c1",
+  "Name": "Cabin class",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "68078ac5d20d161ce5dc82bd",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6807f49ad20d161ce5dc82da",
+  "Name": "Flight Fare",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6807e3d9d20d161ce5dc82d3",
+        "RuleDisplayName": "Minimum Fare",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "6807e3d9d20d161ce5dc82d3",
+        "RuleDisplayName": "Maximum Fare",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      },
+      {
+        "RuleId": "6807ea4dd20d161ce5dc82d5",
+        "RuleDisplayName": "Cheapest Options",
+        "RuleDisplayOrder": 2,
+        "Required": true,
+        "SubRules": [
+          {
+            "RuleId": "6807f04ad20d161ce5dc82d8",
+            "RuleDisplayName": "Select Flexibility Options",
+            "RuleDisplayOrder": 0,
+            "Required": true,
+            "SubRules": [
+              {
+                "RuleId": "686e496a780332d77d7ab093",
+                "RuleDisplayName": "",
+                "RuleDisplayOrder": 0,
+                "Required": true
+              }
+            ]
+          },
+          {
+            "RuleId": "6807f04ad20d161ce5dc82d8",
+            "RuleDisplayName": "Select Flexibility Options",
+            "RuleDisplayOrder": 1,
+            "Required": true,
+            "SubRules": [
+              {
+                "RuleId": "686e4c8f780332d77d7ab094",
+                "RuleDisplayName": "",
+                "RuleDisplayOrder": 0,
+                "Required": true
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "68622a54a2abf12a911ac576",
+  "Name": "Arrival Airport",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "686229fba2abf12a911ac575",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "68622a81a2abf12a911ac577",
+  "Name": "Departure Airport",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "686229fba2abf12a911ac575",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6862168fa2abf12a911ac55a",
+  "Name": "Layover Duration per Stop",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e1b29b494e7a5cb650b8",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "683058e90643734aad3cb09c",
+  "Name": "Number of Bookings per month",
+  "Bucket": "Booking",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e0c39b494e7a5cb650b5",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6830593f0643734aad3cb09d",
+  "Name": "Number of Bookings per year",
+  "Bucket": "Booking",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e1229b494e7a5cb650b6",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "683060dc0643734aad3cb0a8",
+  "Name": "Number of Bookings within a Date Range",
+  "Bucket": "Booking",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e1b29b494e7a5cb650b7",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "Start Date",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      },
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "End Date",
+        "RuleDisplayOrder": 2,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "686215c4a2abf12a911ac555",
+  "Name": "Number of Flight Bookings in a month",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e0c39b494e7a5cb650b5",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6862160fa2abf12a911ac557",
+  "Name": "Number of Flight Bookings in a specific Date Range",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e1b29b494e7a5cb650b7",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "Start Date",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      },
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "End Date",
+        "RuleDisplayOrder": 2,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "686215e8a2abf12a911ac556",
+  "Name": "Number of Flight Bookings in a year",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e1229b494e7a5cb650b6",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "68621654a2abf12a911ac558",
+  "Name": "Number of Layover Stops",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "683051b80643734aad3cb098",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682b612878dd02dc382e1779",
+  "Name": "Travel Date Range (DDMMYY)",
+  "Bucket": "Travel",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "Start Date",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "6807456c75f7d22ea4e3fe94",
+        "RuleDisplayName": "End Date",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "68305bc20643734aad3cb0a6",
+  "Name": "Trip Cost Range",
+  "Bucket": "Trip",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6807e3d9d20d161ce5dc82d3",
+        "RuleDisplayName": "Minimum Cost",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      },
+      {
+        "RuleId": "6807e3d9d20d161ce5dc82d3",
+        "RuleDisplayName": "Maximum Cost",
+        "RuleDisplayOrder": 1,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "68305a360643734aad3cb09e",
+  "Name": "Trip Duration (Number of Days)",
+  "Bucket": "Trip",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e1b29b494e7a5cb650b8",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "687deb32f09869cb79e7d5c8",
+  "Name": "Total Layover Duration",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890e1b29b494e7a5cb650b8",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "687dec8df09869cb79e7d5c9",
+  "Name": "Flight Duration",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "682ac3b072030e4729260719",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "6881ce61fd249eb6152eab56",
+  "Name": "Ancillaries",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6807e3d9d20d161ce5dc82d3",
+        "RuleDisplayName": "Seats",
+        "RuleDisplayOrder": 0,
+        "Required": false
+      },
+      {
+        "RuleId": "6807e3d9d20d161ce5dc82d3",
+        "RuleDisplayName": "Meals",
+        "RuleDisplayOrder": 1,
+        "Required": false
+      },
+      {
+        "RuleId": "6807e3d9d20d161ce5dc82d3",
+        "RuleDisplayName": "Baggage",
+        "RuleDisplayOrder": 2,
+        "Required": false
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682b61c378dd02dc382e177c",
+  "Name": "Travel Days (List of days of the week)",
+  "Bucket": "Travel",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "680b52a19b84da0529619268",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "68305a900643734aad3cb0a0",
+  "Name": "Number of Travellers in a booking",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "6890f0629b494e7a5cb650bf",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "686e5aba780332d77d7ab095",
+  "Name": "Flight Trip Type",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "686e5afd780332d77d7ab096",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "682f2e110643734aad3cb04c",
+  "Name": "Minimum Baggage",
+  "Bucket": "Flights",
+  "Scope": {
+    "TravelPolicy": [
+      {
+        "RuleId": "686e149f780332d77d7ab08d",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE"
+},
+{
+  "_id": "680cda63761f3abd5e890202",
+  "Name": "List - single select",
+  "Bucket": "Tags",
+  "Scope": {
+    "Tag": [
+      {
+        "RuleId": "680cd948761f3abd5e890200",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE",
+  "IsActive": true
+},
+{
+  "_id": "680cdd16761f3abd5e890206",
+  "Name": "List - multi select",
+  "Bucket": "Tags",
+  "Scope": {
+    "Tag": [
+      {
+        "RuleId": "680cd9ef761f3abd5e890201",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE",
+  "IsActive": true
+},
+{
+  "_id": "680ce90d761f3abd5e890215",
+  "Name": "User ID",
+  "Bucket": "Tags",
+  "Scope": {
+    "Tag": [
+      {
+        "RuleId": "680ce02f761f3abd5e89020c",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 5,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE",
+  "IsActive": true
+},
+{
+  "_id": "680ce478761f3abd5e89020f",
+  "Name": "Checkbox",
+  "Bucket": "Tags",
+  "Scope": {
+    "Tag": [
+      {
+        "RuleId": "680cde85761f3abd5e890209",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 2,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE",
+  "IsActive": true
+},
+{
+  "_id": "680ce5f8761f3abd5e890213",
+  "Name": "Location",
+  "Bucket": "Tags",
+  "Scope": {
+    "Tag": [
+      {
+        "RuleId": "680cdf50761f3abd5e89020b",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 4,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE",
+  "IsActive": true
+},
+{
+  "_id": "680ce5f8761f3abd5e890211",
+  "Name": "Tag Date",
+  "Bucket": "Tags",
+  "Scope": {
+    "Tag": [
+      {
+        "RuleId": "680cdef5761f3abd5e89020a",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 3,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE",
+  "IsActive": true
+},
+{
+  "_id": "680ce9b5761f3abd5e890216",
+  "Name": "Free text",
+  "Bucket": "Tags",
+  "Scope": {
+    "Tag": [
+      {
+        "RuleId": "680ce0e6761f3abd5e89020d",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 7,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE",
+  "IsActive": true
+},
+{
+  "_id": "6862582d34a40a46a8e0d0a1",
+  "Name": "List - with add",
+  "Bucket": "Tags",
+  "Scope": {
+    "Tag": [
+      {
+        "RuleId": "680ce1c0761f3abd5e89020e",
+        "RuleDisplayName": "",
+        "RuleDisplayOrder": 0,
+        "Required": true
+      }
+    ]
+  },
+  "Tracking": {
+    "CreatedBy": "67615bd9cd58ac147c2710be",
+    "CreatedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67615bd9cd58ac147c2710be",
+    "ModifiedAt": {
+      "$date": "2025-04-03T10:54:12.783Z"
+    },
+    "ModifiedIp": "192.0.1.96"
+  },
+  "Status": "ACTIVE",
+  "IsActive": true
+}]

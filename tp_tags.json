@@ -1,0 +1,2547 @@
+[{
+  "_id": "0196cdb9-66be-731a-8c1e-3a0a4d9c53aa",
+  "Name": "Region",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T07:36:42.015Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59728094",
+    "ModifiedAt": {
+      "$date": "2025-07-16T11:46:25.766Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "PREDEFINED",
+  "Rank": {
+    "$numberLong": "7"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "NOT_APPLICABLE",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "International",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    },
+    {
+      "Id": "2",
+      "Name": "Domestic",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "0196fd7d-67a9-7015-8ba6-68cb9b6665e2",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Placeholder": null,
+  "RegularExpression": null,
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196cdba-74a7-7144-ac93-c948353a52f9",
+  "Name": "Business Unit",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T07:37:51.018Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-14T10:07:00.303Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "8"
+  },
+  "TagTypes": [
+    "ORGANIZATION"
+  ],
+  "Modules": [
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196cdb9-66be-731a-8c1e-3a0a4d9c53aa",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ARCHIVED",
+  "TagValueTypes": "FreeText"
+},
+{
+  "_id": "0196cdc7-820f-71b1-9d54-41845afcc57b",
+  "Name": "Project Name",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T07:52:06.418Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59728094",
+    "ModifiedAt": {
+      "$date": "2025-07-16T07:19:20.462Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "7"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196cdc7-e229-778c-88d4-e5134a332ea7",
+  "Name": "Client Id",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T07:52:31.064Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59728094",
+    "ModifiedAt": {
+      "$date": "2025-07-16T07:27:19.264Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "6"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "680cd5e4761f3abd5e8901fc",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ARCHIVED"
+},
+{
+  "_id": "0196cdc9-a1a4-735d-a31d-52ae63ec99f9",
+  "Name": "Training Team Group",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T07:54:25.574Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59728094",
+    "ModifiedAt": {
+      "$date": "2025-07-16T08:41:05.265Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "28"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "CheckBox",
+  "Modules": [
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "",
+      "ApproverIds": [],
+      "ParentTagValueId": "",
+      "MatchType": null,
+      "Date": null,
+      "Location": {
+        "Latitude": 17.9333915,
+        "Longitude": 72.82388209999999,
+        "Name": "Pizza By The Bay",
+        "PostalAddress": {
+          "RegionCode": "IN",
+          "LanguageCode": "en-US",
+          "PostalCode": "400020",
+          "AdministrativeArea": "Maharashtra",
+          "Locality": "Mumbai",
+          "Address": "Soona Mahal 143, Marine Dr, Churchgate"
+        }
+      }
+    }
+  ],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196cdca-8aa4-735b-ae3c-e53728e51b60",
+  "Name": "Date of Joining1234",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T07:55:25.315Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-04T13:57:44.682Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "5"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListMultiSelect",
+  "Modules": [
+    "TICKET",
+    "REPORTS",
+    "INVOICE",
+    "REVIEW",
+    "APPROVAL_WORKFLOW",
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0197bf9a-7214-7322-8ece-62003ecd08f0",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Tag",
+      "ApproverIds": [],
+      "ParentTagValueId": "1",
+      "MatchType": null,
+      "Date": {
+        "FromDate": null,
+        "ToDate": null
+      }
+    }
+  ],
+  "GroupId": "0197c964-049c-753c-849c-399c29cf35f7",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Placeholder": null,
+  "RegularExpression": null,
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196cdca-ea84-707a-ae96-8b42a3deff7f",
+  "Name": "Blood Group",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T07:55:49.815Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-06-27T07:26:04.576Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "15"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "TICKET",
+    "INVOICE",
+    "REVIEW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "HR",
+      "ApproverIds": [
+        "678f8dade615c41c8efda809"
+      ],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "680cd5e4761f3abd5e8901fc",
+  "Name": "Region1",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "TmcEntityId": "*",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "OrgEntityId": "*",
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ParentTagId": "680cd5e4761f3abd5e8901fc",
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "522"
+  },
+  "TagTypes": [
+    "ORGANIZATION",
+    "TRAVELER"
+  ],
+  "Modules": [
+    "TICKET",
+    "INVOICE",
+    "REVIEW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "UK",
+      "ApproverIds": [
+        "6810a62337732dd8433a00cf",
+        "67e668f40104fe049bec1cfc"
+      ],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "Conditions": [],
+  "ModulesInGroup": [
+    "TICKET",
+    "INVOICE",
+    "REVIEW"
+  ],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "Tracking": {
+    "CreatedBy": "6788d39ed4151ac0ef8646eb",
+    "CreatedAt": {
+      "$date": "2025-01-27T10:54:12.783Z"
+    },
+    "CreatedIp": "192.0.1.96",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-06-20T05:18:48.253Z"
+    },
+    "ModifiedIp": "192.0.1.96",
+    "ModifiedByIp": "172.27.227.235"
+  },
+  "TagValueType": "ListSingleSelect",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196cec8-ec51-7449-877d-f5b2588d9122",
+  "Name": "Branch Location predefined",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T12:33:16.415Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-01T09:34:29.215Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "10"
+  },
+  "TagTypes": [
+    "ORGANIZATION"
+  ],
+  "TagValueType": "FreeText",
+  "Modules": [
+    "TICKET",
+    "REPORTS",
+    "REVIEW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0197b130-19c7-7563-a033-8973482f0a72",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Delhi",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "2",
+      "Name": "Bengaluru",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "3",
+      "Name": "Dubai",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "4",
+      "Name": "Pune",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "5",
+      "Name": "Sharjah",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ModulesInGroup": [
+    "STATEMENTS"
+  ],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196ceca-26c4-702c-9b92-bacfba717961",
+  "Name": "Travel Intent",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T12:34:36.869Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-14T12:49:00.624Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "13"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "TICKET",
+    "REVIEW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0196cec8-ec51-7449-877d-f5b2588d9122",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196cf08-e5ab-7367-8d88-05315b9f4fbb",
+  "Name": "City151",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-14T13:43:08.972Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59728094",
+    "ModifiedAt": {
+      "$date": "2025-07-16T07:19:20.760Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "11"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0196d851-8c92-7656-ba16-363638a06bec",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Washigton56",
+      "ApproverIds": [
+        "67c56bacf5f1e77f59718083"
+      ],
+      "ParentTagValueId": "1"
+    },
+    {
+      "Id": "2",
+      "Name": "Washigton51",
+      "ApproverIds": [
+        "67c56bacf5f1e77f59718083"
+      ],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIve"
+},
+{
+  "_id": "0196d26e-2822-751b-991a-46bd5e9deedd",
+  "Name": "T45",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2fae7",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T05:32:36.771Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59728094",
+    "ModifiedAt": {
+      "$date": "2025-07-16T07:25:44.366Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "1"
+  },
+  "TagTypes": [
+    "PRODUCT"
+  ],
+  "TagValueType": "Date",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "active"
+},
+{
+  "_id": "0196d2a3-1b98-7105-b542-a81a6bbe7c20",
+  "Name": "Travel Intent",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T06:30:27.016Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-22T10:13:31.706Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "14"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "TICKET",
+    "REVIEW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0196cec8-ec51-7449-877d-f5b2588d9122",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d2c5-e799-7391-9873-6f83edf799fc",
+  "Name": "City12",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T07:08:27.419Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-15T07:25:34.247Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "17"
+  },
+  "TagTypes": [
+    "TRIP",
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "680cd5e4761f3abd5e8901fc",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d2cc-4323-7177-815e-0bc09be685cb",
+  "Name": "city122",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T07:15:24.068Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-15T07:25:01.697Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "18"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d2cc-fc82-7185-a9b3-cdafe7a3ea6d",
+  "Name": "City122",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T07:16:11.524Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-15T07:25:12.008Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "22"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "680cd5e4761f3abd5e8901fc",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d2cd-be0e-76ab-a86f-c96b87e805b5",
+  "Name": "departmentqa",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T07:17:01.071Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-15T07:22:09.548Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "23"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0196cec8-ec51-7449-877d-f5b2588d9122",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d2cf-15b8-7556-9e95-32234dae7890",
+  "Name": "City",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T07:18:29.049Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-06-20T10:01:06.853Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "PREDEFINED",
+  "Rank": {
+    "$numberLong": "12"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196d2cf-15b8-7556-9e95-32234dae7890",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "UK-HR",
+      "ApproverIds": [
+        "67c56bacf5f1e77f59718083"
+      ],
+      "ParentTagValueId": null
+    }
+  ],
+  "GroupId": "0196fbf6-6746-7269-a92d-99ef20aca425",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d2d6-3410-7586-8bc0-dd5e90327b71",
+  "Name": "ya123",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T07:26:15.570Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-28T04:33:16.986Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "186"
+  },
+  "TagTypes": [
+    "TRAVELER",
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW",
+    "TICKET",
+    "REPORTS",
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196cdb5-d836-715c-b3c1-ffe4f7b71565",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "78",
+      "ApproverIds": [],
+      "ParentTagValueId": "3"
+    }
+  ],
+  "GroupId": "0196fd80-44b4-7512-a5cd-32cb601aca70",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW",
+    "TICKET",
+    "REPORTS",
+    "STATEMENTS"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d2d6-e2ad-719c-ae77-0e674fa0808c",
+  "Name": "DTbranch Information123",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T07:27:00.270Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-29T05:43:59.368Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "16"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "ListMultiSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW",
+    "TICKET",
+    "REPORTS",
+    "STATEMENTS",
+    "INVOICE",
+    "REVIEW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "22",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    },
+    {
+      "Id": "2",
+      "Name": "Hello",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    },
+    {
+      "Id": "3",
+      "Name": "23",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    },
+    {
+      "Id": "4",
+      "Name": "Yeah",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "01970c0b-e966-716f-9255-fb72c2c69cc5",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW",
+    "TICKET",
+    "REPORTS",
+    "STATEMENTS",
+    "INVOICE",
+    "REVIEW"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d320-1b32-74f9-bfc9-65ecb98d3653",
+  "Name": "Location Tag",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T08:46:58.867Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-21T05:34:33.040Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "20"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "TICKET"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0196cdb9-66be-731a-8c1e-3a0a4d9c53aa",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d336-cfe6-77a7-82f7-ea73ac2b62d1",
+  "Name": "City12",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T09:11:46.919Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-15T09:19:18.009Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "25"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "NOT_APPLICABLE",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d33d-8866-7260-bfb9-8382805490b1",
+  "Name": "data Product Information",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T09:19:07.368Z"
+    },
+    "CreatedByIp": "10.11.1.86",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-21T05:38:53.587Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "26"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "All",
+  "IsMandatory": true,
+  "ParentTagId": "0196cdc9-a1a4-735d-a31d-52ae63ec99f9",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d369-ecdc-7038-82ed-2cb8a2eaec54",
+  "Name": "DepartmentQA",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T10:07:36.670Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-22T10:25:01.274Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "27"
+  },
+  "TagTypes": [
+    "ORGANIZATION",
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "680cd5e4761f3abd5e8901fc",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d3f5-6559-75df-8da4-6cc5e473cddd",
+  "Name": "Create Travel",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T12:39:57.019Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-01T07:02:04.723Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "19"
+  },
+  "TagTypes": [
+    "TRAVELER",
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "STATEMENTS",
+    "REPORTS",
+    "APPROVAL_WORKFLOW",
+    "INVOICE",
+    "REVIEW",
+    "TICKET"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0196e88f-a67b-73b8-9361-e28a0ba5bdb2",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "21",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    },
+    {
+      "Id": "2",
+      "Name": "fgrt",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    },
+    {
+      "Id": "3",
+      "Name": "21",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "01970c0b-e966-716f-9255-fb72c2c69cc5",
+  "ModulesInGroup": [
+    "STATEMENTS",
+    "REPORTS",
+    "APPROVAL_WORKFLOW",
+    "INVOICE",
+    "REVIEW",
+    "TICKET"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d3f8-eda9-746e-aa93-747be6fc26fd",
+  "Name": "Project Scope",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T12:43:48.523Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-21T06:39:44.202Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "PREDEFINED",
+  "Rank": {
+    "$numberLong": "21"
+  },
+  "TagTypes": [
+    "ORGANIZATION"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "TICKET"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "On-site",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ModulesInGroup": [
+    "REPORTS"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d3fd-1ee0-7590-b0af-64eefa5da734",
+  "Name": "Project Locations",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T12:48:23.267Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-21T05:18:14.939Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "32"
+  },
+  "TagTypes": [
+    "ORGANIZATION"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "TICKET",
+    "REPORTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "680cd5e4761f3abd5e8901fc",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d3fd-e2e9-7169-af98-5576b14dc8bf",
+  "Name": "Locations",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T12:49:13.450Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-01T05:38:29.922Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "33"
+  },
+  "TagTypes": [
+    "ORGANIZATION"
+  ],
+  "TagValueType": "ListWithAdd",
+  "Modules": [
+    "REPORTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Onsite",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "2",
+      "Name": "Off-Shore",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ModulesInGroup": [
+    "REPORTS"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d401-e527-7550-9620-24a937f8393b",
+  "Name": "Scope of Projects",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T12:53:36.215Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-01T11:15:01.959Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "35"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "User ID",
+  "Modules": [
+    "TICKET",
+    "REPORTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Development",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ModulesInGroup": [
+    "REPORTS"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d44a-821a-720d-9b53-ed1f654baa94",
+  "Name": "Cost Centre",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-15T14:12:55.132Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-22T09:26:32.576Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "39"
+  },
+  "TagTypes": [
+    "ORGANIZATION"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "REPORTS",
+    "REVIEW",
+    "APPROVAL_WORKFLOW",
+    "TICKET",
+    "STATEMENTS",
+    "INVOICE"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196cdba-74a7-7144-ac93-c948353a52f9",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d76e-c9ce-745d-bb02-0a2689180ab0",
+  "Name": "datawmdeo8d5t6cccccc123",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T04:51:24.241Z"
+    },
+    "CreatedByIp": "10.11.1.86",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-27T13:37:16.056Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "40"
+  },
+  "TagTypes": [
+    "TRAVELER",
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196cdb5-d836-715c-b3c1-ffe4f7b71565",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "45",
+      "ApproverIds": [],
+      "ParentTagValueId": "2"
+    }
+  ],
+  "GroupId": "01970bd0-663f-700d-b55e-af83cba8fffb",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d778-84d5-75ab-bb13-9376df5fcc01",
+  "Name": "Tag3",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:02:01.943Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-21T08:53:23.502Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "43"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "NOT_APPLICABLE",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "UK-HR",
+      "ApproverIds": [
+        "67c56bacf5f1e77f59718083"
+      ],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d77f-9dfc-73c8-afc6-10b45cf831ed",
+  "Name": "Air Cabin",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:09:47.136Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-28T12:12:41.495Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "24"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0196d2cf-15b8-7556-9e95-32234dae7890",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "UK-HR",
+      "ApproverIds": [
+        "6814574a858608a81a9a4659"
+      ],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d786-4269-712a-878e-0b9911801446",
+  "Name": "ProjectPhase12222",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:17:02.444Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-27T12:42:43.961Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "46"
+  },
+  "TagTypes": [
+    "TRIP",
+    "TRAVELER"
+  ],
+  "TagValueType": "ListMultiSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196fcba-62d7-7428-82f5-318596dd4026",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "33",
+      "ApproverIds": [],
+      "ParentTagValueId": "2"
+    },
+    {
+      "Id": "2",
+      "Name": "34",
+      "ApproverIds": [],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "01970bd0-663f-700d-b55e-af83cba8fffb",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d798-2a60-742f-ab61-4a692ac973d7",
+  "Name": "City12",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:36:36.032Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-16T12:16:42.105Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "47"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "NOT_APPLICABLE",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Bangalore",
+      "ApproverIds": [
+        "67c56bacf5f1e77f59718083"
+      ],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7a0-91ea-7023-b099-29367c6cae22",
+  "Name": "T451",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2fae7",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:45:46.761Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": null,
+    "ModifiedAt": null,
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "2"
+  },
+  "TagTypes": [
+    "PRODUCT"
+  ],
+  "TagValueType": "Date",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7a6-49fc-74d0-9c78-289b4646abf7",
+  "Name": "Tag creation for the testing assign parent",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:52:01.536Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-26T13:59:08.906Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "50"
+  },
+  "TagTypes": [
+    "TRAVELER",
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "REPORTS",
+    "APPROVAL_WORKFLOW",
+    "INVOICE"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196cdb5-d836-715c-b3c1-ffe4f7b71565",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7a8-cb01-748c-83f3-1e852e60d89e",
+  "Name": "Tag creation for assign parent ",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:54:45.636Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-22T10:53:43.803Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "52"
+  },
+  "TagTypes": [
+    "ORGANIZATION"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "0196d3fd-1ee0-7590-b0af-64eefa5da734",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7aa-8b10-72a3-8445-2c0b0d32c365",
+  "Name": "Tag created for testing functionality",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:56:40.338Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-22T09:18:47.709Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "53"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "REPORTS",
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196d2d6-e2ad-719c-ae77-0e674fa0808c",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7ab-8c78-767d-a523-2e8222ce1a5b",
+  "Name": "Featured Tag",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:57:46.325Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-28T13:53:45.690Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "30"
+  },
+  "TagTypes": [
+    "TRAVELER",
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "1",
+      "ApproverIds": [],
+      "ParentTagValueId": "2"
+    }
+  ],
+  "GroupId": "01970bd2-0069-77ee-846f-d3059800fe83",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7ac-6c4f-76b8-aedd-1574af779f6e",
+  "Name": "Courses Kerala University",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T05:58:43.536Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-19T11:21:28.013Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "58"
+  },
+  "TagTypes": [
+    "TRAVELER",
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "REPORTS",
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "B.Sc Computer Science",
+      "ApproverIds": [
+        "67c56bacf5f1e77f5971808a",
+        "6814574a858608a81a9a4659"
+      ],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "2",
+      "Name": "B.Com Finance",
+      "ApproverIds": [
+        "6814574a858608a81a9a4659"
+      ],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "3",
+      "Name": "BBA ",
+      "ApproverIds": [
+        "67c56bacf5f1d77f59718086"
+      ],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "4",
+      "Name": "B.Tech",
+      "ApproverIds": [
+        "0195f19f-dfdc-7404-9a47-583f0b0730fc"
+      ],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ModulesInGroup": [
+    "TICKET"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7b1-d832-7035-be72-00415500f9bc",
+  "Name": "Specialization",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T06:04:38.932Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-02T11:45:42.733Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "60"
+  },
+  "TagTypes": [
+    "TRIP"
+  ],
+  "TagValueType": "CheckBox",
+  "Modules": [
+    "APPROVAL_WORKFLOW",
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "UK-HR",
+      "ApproverIds": [
+        "67c56bacf5f1e77f59718083"
+      ],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7e2-8c95-7091-8563-d7f8c2299aed",
+  "Name": "Tag 123",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T06:57:50.743Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-01T08:37:05.823Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "62"
+  },
+  "TagTypes": [
+    "ORGANIZATION",
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "STATEMENTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "680cd5e4761f3abd5e8901fc",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "1234",
+      "ApproverIds": [
+        "6814574a858608a81a9a4659"
+      ],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ModulesInGroup": [
+    "STATEMENTS"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d7f0-cd00-7164-a735-26869ae639ad",
+  "Name": "Tag for Edit Analysis",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T07:13:24.738Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-16T12:13:04.734Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "66"
+  },
+  "TagTypes": [
+    "TRAVELER",
+    "TRIP"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "TICKET"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Edit by Admin",
+      "ApproverIds": [
+        "67c56bacf5f1e77f5971808a"
+      ],
+      "ParentTagValueId": ""
+    },
+    {
+      "Id": "2",
+      "Name": "Edit by Finance",
+      "ApproverIds": [
+        "6814574a858608a81a9a4659"
+      ],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "680cd08d761f3abd5e8901f1",
+  "ModulesInGroup": [
+    "TICKET",
+    "REPORTS"
+  ],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d851-8c92-7656-ba16-363638a06bec",
+  "Name": "City123",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T08:59:05.332Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-29T04:51:47.806Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "31"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196cdc9-a1a4-735d-a31d-52ae63ec99f9",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Bangalore",
+      "ApproverIds": [
+        "67c56bacf5f1e77f59718083"
+      ],
+      "ParentTagValueId": "1"
+    }
+  ],
+  "GroupId": "01970c0a-e7d9-7794-aded-3f633f3da8f6",
+  "ModulesInGroup": [
+    "APPROVAL_WORKFLOW",
+    "INVOICE"
+  ],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d857-afaa-76ae-8e3a-e03c990e1648",
+  "Name": "Tags 123",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T09:05:47.435Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-06-27T09:44:08.063Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "83"
+  },
+  "TagTypes": [
+    "ORGANIZATION"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "INACTIVE"
+},
+{
+  "_id": "0196d85a-4591-7786-ab7e-4e71f08ff627",
+  "Name": "Tagnews",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T09:08:36.883Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-07-01T11:06:06.493Z"
+    },
+    "ModifiedByIp": "127.0.0.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "84"
+  },
+  "TagTypes": null,
+  "TagValueType": "User ID",
+  "Modules": [
+    "APPROVAL_WORKFLOW"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": true,
+  "ParentTagId": "NOT_APPLICABLE",
+  "Values": [
+    {
+      "Id": "1",
+      "Name": "Bangalore",
+      "ApproverIds": [],
+      "ParentTagValueId": ""
+    }
+  ],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": false,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d8ec-c149-7038-b65d-94087cc08341",
+  "Name": "wertyui",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T11:48:36.812Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-16T12:04:14.505Z"
+    },
+    "ModifiedByIp": null
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "87"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "REPORTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196cdca-ea84-707a-ae96-8b42a3deff7f",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d8ed-2e44-77be-81ee-631d52936c1d",
+  "Name": "vuubon",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T11:49:04.805Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-16T11:57:47.113Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "91"
+  },
+  "TagTypes": [
+    "ORGANIZATION",
+    "TRAVELER"
+  ],
+  "TagValueType": "ListMultiSelect",
+  "Modules": [
+    "INVOICE"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "680cd5e4761f3abd5e8901fc",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": true,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+},
+{
+  "_id": "0196d8f6-3e92-7687-9146-0a5395e86ab9",
+  "Name": "ASRTYUI",
+  "TaasId": "67a2fcd3aa0b5f0619638c3d",
+  "TmcId": "67626cbdb63c66c4ab2710c5",
+  "OrgId": "67b48c57cfa9a8dc22a2faf6",
+  "Tracking": {
+    "CreatedBy": "67c56bacf5f1e77f59718083",
+    "CreatedAt": {
+      "$date": "2025-05-16T11:58:58.806Z"
+    },
+    "CreatedByIp": "127.0.0.1",
+    "ModifiedBy": "67c56bacf5f1e77f59718083",
+    "ModifiedAt": {
+      "$date": "2025-05-16T12:04:09.395Z"
+    },
+    "ModifiedByIp": "192.168.1.1"
+  },
+  "Category": "CUSTOM",
+  "Rank": {
+    "$numberLong": "336"
+  },
+  "TagTypes": [
+    "TRAVELER"
+  ],
+  "TagValueType": "ListSingleSelect",
+  "Modules": [
+    "REPORTS"
+  ],
+  "TravelIntent": "ALL",
+  "IsMandatory": false,
+  "ParentTagId": "0196cdca-8aa4-735b-ae3c-e53728e51b60",
+  "Values": [],
+  "GroupId": "",
+  "ModulesInGroup": [],
+  "Conditions": [],
+  "IsDisabled": false,
+  "IsDraft": true,
+  "TmcEntityId": "*",
+  "OrgEntityId": "*",
+  "Status": "ACTIVE"
+}]

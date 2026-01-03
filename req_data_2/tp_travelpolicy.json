@@ -1,0 +1,198 @@
+[
+    {
+        "_id": "689495fa46e56b65ed711f91",
+        "Name": "Restricted Itinerary Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "680743ca75f7d22ea4e3fe90",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "EXACTLY_MATCHES", "MatchValue": {"$date": "2025-08-06T18:30:00Z"}}]
+                    },
+                    {
+                        "RuleDisplayOrder": 1,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "EXACTLY_MATCHES", "MatchValue": {"$date": "2025-10-06T18:30:00Z"}}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    },
+    {
+        "_id": "68a51bfd46e56b65ed71a234",
+        "Name": "Q4 Project Travel Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "680b57f69b84da0529619272",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "EXACTLY_MATCHES", "MatchValue": {"$date": "2025-10-01T00:00:00Z"}}]
+                    },
+                    {
+                        "RuleDisplayOrder": 1,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "EXACTLY_MATCHES", "MatchValue": {"$date": "2025-10-31T23:59:59Z"}}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    },
+    {
+        "_id": "68a52c1a46e56b65ed71b456",
+        "Name": "Small Group Travel Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "68305a900643734aad3cb0a0",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "less_than_or_equal_to", "MatchValue": "2"}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    },
+
+    {
+        "_id": "68b11a01a2abf12a911ad111",
+        "Name": "Onward Flights Only Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "686e5aba780332d77d7ab095",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "exactly_matches", "MatchValue": "Onward"}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    },
+
+    {
+        "_id": "68b11a02a2abf12a911ad222",
+        "Name": "Early Morning Departures Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "682ad7f3f51a85923f91d48e",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleDisplayName": "Start Time",
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "EXACTLY_MATCHES", "MatchValue": "00:00"}]
+                    },
+                    {
+                        "RuleDisplayOrder": 1,
+                        "RuleDisplayName": "End Time",
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "EXACTLY_MATCHES", "MatchValue": "05:00"}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    },
+
+    {
+        "_id": "68b11a03a2abf12a911ad333",
+        "Name": "Weekday Departure Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "682b61ad78dd02dc382e177b",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "matches_regex", "MatchValue": "(Monday|Wednesday|Friday)"}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    },
+
+
+    {
+        "_id": "68b11a04a2abf12a911ad444",
+        "Name": "Maximum Layover Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "68621654a2abf12a911ac558",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "less_than_or_equal_to", "MatchValue": "1"}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    },
+
+
+    {
+        "_id": "68b11a05a2abf12a911ad555",
+        "Name": "Economy Class Only Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "68079fcad20d161ce5dc82c1",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "exactly_matches", "MatchValue": "Economy"}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    },
+
+    {
+        "_id": "68b11a06a2abf12a911ad666",
+        "Name": "Approved Departure Airports Policy",
+        "UserSegmentId": "67bd3bf96f2d0f3a798c9562",
+        "IsDefault": false,
+        "Constraints": [
+            {
+                "PolicyConstraintId": "68622a81a2abf12a911ac577",
+                "Rules": [
+                    {
+                        "RuleDisplayOrder": 0,
+                        "RuleOperator": "NOT_APPLICABLE",
+                        "RuleOptions": [{"MatchType": "matches_regex", "MatchValue": "(Bangalore|Mumbai|Pune)"}]
+                    }
+                ]
+            }
+        ],
+        "Status": "ACTIVE"
+    }
+]

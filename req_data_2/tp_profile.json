@@ -1,0 +1,79 @@
+{
+    "_id": "678f8dade615c41c8efda809",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2720c5",
+    "TmcEntityId": "684170746862190b70915ae2",
+    "OrgId": "*",
+    "OrgEntityId": "*",
+    "FirstName": "Krishna Sumanth",
+    "MiddleName": "",
+    "LastName": "Y",
+    "Email": "sumanth@mail.com",
+    "UserId": "678f8dade615c41c8efda808",
+    "Roles": [
+        "6780bb0cf66fa2cfb18274b3"
+    ],
+    "Acls": [
+        {
+            "Attributes": [
+                "MY_TRIP_LISTING"
+            ],
+            "AclId": "67c067086cc831dd3a7f1039a"
+        },
+        {
+            "Attributes": [
+                "MY_FLIGHTAIRLINE_LISTING"
+            ],
+            "AclId": "677fa46b596d5d7d41d6a00a"
+        }
+    ],
+    "ModeOfLogin": [
+        "Password",
+        "SSO"
+    ],
+    "LoginProvider": "Google",
+    "AdditionalAttributes": {
+        "CountryOfResidence": "India",
+        "EmployeeId": "EMP001",
+        "Title": "Mr.",
+        "JobTitle": "Software Engineer",
+        "Address": "138, pillaiyar Kovil Street, Sendharapatti"
+    },
+    "IsdCode": "91",
+    "PhoneNumber": "9492560618",
+    "Tracking": {
+        "CreatedBy": "67615bd9cd58ac147c2710be",
+        "CreatedAt": {
+            "$date": "2025-01-27T10:54:12.783Z"
+        },
+        "CreatedIp": "192.0.1.96",
+        "ModifiedBy": "67615bd9cd58ac147c2710be",
+        "ModifiedAt": {
+            "$date": "2025-01-27T10:54:12.783Z"
+        },
+        "ModifiedIp": "192.0.1.96"
+    },
+    "IsActive": true,
+    "Gender": {
+        "TagId": "6867d73aa79d9d2cb86ec431",
+        "ValueId": "2"
+    },
+    "Tags": [
+        {
+            "TagId": "6867d800a79d9d2cb86ec432",
+            "ValueId": "1"
+        },
+        {
+            "TagId": "6867d2dfa79d9d2cb86ec424",
+            "ValueId": "2"
+        },
+        {
+            "TagId": "6867d56aa79d9d2cb86ec42c",
+            "ValueId": "3"
+        },
+        {
+            "TagId": "6867d645a79d9d2cb86ec42d",
+            "ValueId": "1"
+        }
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "_id": "680cd50c761f3abd5e8901fb",
+    "Name": "Department",
+    "TaasId": "67a2fcd3aa0b5f0619638c3d",
+    "TmcId": "67626cbdb63c66c4ab2710c5",
+    "TmcEntityId": "67626cbdb63c66c4ab3466df",
+    "OrgId": "67b48c57cfa9a8dc32a2fae7",
+    "OrgEntityId": "67b48c57cfa9a8dc32b38def",
+    "GroupId": "680cd08d761f3abd5e8901f1",
+    "ParentTagId": "680cd5e4761f3abd5e8901fc",
+    "Category": "CUSTOM",
+    "Rank": 1,
+    "TagTypes": [
+        "TRIP",
+        "TRAVELLER"
+    ],
+    "TagValueType": "680cda63761f3abd5e890202",
+    "Modules": [
+        "TICKET",
+        "INVOICE",
+        "REVIEW"
+    ],
+    "TravelIntent": "ALL",
+    "IsMandatory": true,
+    "Values": [
+        {
+            "Id": "1",
+            "Name": "HR",
+            "ApproverIds": [
+                "Priya"
+            ],
+            "ParentTagValueId": "1"
+        },
+        
+        {
+            "Id": "2",
+            "Name": "BI",
+            "ApproverIds": [
+                "Jane"
+            ],
+            "ParentTagValueId": "2"
+        }
+    ],
+    "Conditions": [],
+    "ModulesInGroup": [
+        "REVIEW",
+        "TICKET"
+    ],
+    "IsDisabled": false,
+    "IsDraft": false,
+    "Tracking": {
+        "CreatedBy": "67615bd9cd58ac147c2710be",
+        "CreatedAt": {
+            "$date": "2025-01-27T10:54:12.783Z"
+        },
+        "CreatedIp": "192.0.1.96",
+        "ModifiedBy": "67615bd9cd58ac147c2710be",
+        "ModifiedAt": {
+            "$date": "2025-01-27T10:54:12.783Z"
+        },
+        "ModifiedIp": "192.0.1.96"
+    },
+    "Status": "ACTIVE"
+}
